@@ -1,0 +1,61 @@
+Xsession: X session started for maria-profesora at jue 15 ene 2026 09:28:40 CET
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting XAUTHORITY=/home/maria-profesora/.Xauthority
+localuser:maria-profesora being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+08:28:42.615495 main     VBoxClient 7.0.8 r156879 (verbosity: 0) linux.amd64 (Apr 17 2023 18:38:34) release log
+08:28:42.615500 main     Log opened 2026-01-15T08:28:42.615486000Z
+08:28:42.615544 main     OS Product: Linux
+08:28:42.615554 main     OS Release: 6.1.0-42-amd64
+08:28:42.615605 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.1.159-1 (2025-12-30)
+08:28:42.615614 main     Executable: /opt/VBoxGuestAdditions-7.0.8/bin/VBoxClient
+08:28:42.615615 main     Process ID: 996
+08:28:42.615616 main     Package type: LINUX_64BITS_GENERIC
+08:28:42.615626 main      VBoxClient 7.0.8 r156879 started. Verbose level = 0. Wayland environment detected: no
+08:28:42.615634 main      Service: Shared Clipboard
+08:28:42.622583 main     VBoxClient 7.0.8 r156879 (verbosity: 0) linux.amd64 (Apr 17 2023 18:38:34) release log
+08:28:42.622587 main     Log opened 2026-01-15T08:28:42.622577000Z
+08:28:42.622625 main     OS Product: Linux
+08:28:42.622635 main     OS Release: 6.1.0-42-amd64
+08:28:42.622642 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.1.159-1 (2025-12-30)
+08:28:42.622649 main     Executable: /opt/VBoxGuestAdditions-7.0.8/bin/VBoxClient
+08:28:42.622650 main     Process ID: 1000
+08:28:42.622651 main     Package type: LINUX_64BITS_GENERIC
+08:28:42.622661 main      VBoxClient 7.0.8 r156879 started. Verbose level = 0. Wayland environment detected: no
+08:28:42.622669 main      Service: VirtualBox host version check
+08:28:42.628415 main     VBoxClient 7.0.8 r156879 (verbosity: 0) linux.amd64 (Apr 17 2023 18:38:34) release log
+08:28:42.628418 main     Log opened 2026-01-15T08:28:42.628410000Z
+08:28:42.628447 main     OS Product: Linux
+08:28:42.628454 main     OS Release: 6.1.0-42-amd64
+08:28:42.628459 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.1.159-1 (2025-12-30)
+08:28:42.628464 main     Executable: /opt/VBoxGuestAdditions-7.0.8/bin/VBoxClient
+08:28:42.628465 main     Process ID: 1008
+08:28:42.628465 main     Package type: LINUX_64BITS_GENERIC
+08:28:42.628472 main      VBoxClient 7.0.8 r156879 started. Verbose level = 0. Wayland environment detected: no
+08:28:42.628478 main      Service: Seamless Mode Support
+08:28:42.633625 main     VBoxClient 7.0.8 r156879 (verbosity: 0) linux.amd64 (Apr 17 2023 18:38:34) release log
+08:28:42.633627 main     Log opened 2026-01-15T08:28:42.633620000Z
+08:28:42.633655 main     OS Product: Linux
+08:28:42.633661 main     OS Release: 6.1.0-42-amd64
+08:28:42.633666 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.1.159-1 (2025-12-30)
+08:28:42.633670 main     Executable: /opt/VBoxGuestAdditions-7.0.8/bin/VBoxClient
+08:28:42.633671 main     Process ID: 1015
+08:28:42.633671 main     Package type: LINUX_64BITS_GENERIC
+08:28:42.633678 main      VBoxClient 7.0.8 r156879 started. Verbose level = 0. Wayland environment detected: no
+08:28:42.633682 main      Service: Drag'n'Drop
+08:28:42.638064 main     VBoxClient 7.0.8 r156879 (verbosity: 0) linux.amd64 (Apr 17 2023 18:38:34) release log
+08:28:42.638071 main     Log opened 2026-01-15T08:28:42.638060000Z
+08:28:42.638099 main     OS Product: Linux
+08:28:42.638105 main     OS Release: 6.1.0-42-amd64
+08:28:42.638110 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.1.159-1 (2025-12-30)
+08:28:42.638114 main     Executable: /opt/VBoxGuestAdditions-7.0.8/bin/VBoxClient
+08:28:42.638115 main     Process ID: 1020
+08:28:42.638115 main     Package type: LINUX_64BITS_GENERIC
+08:28:42.638121 main      VBoxClient 7.0.8 r156879 started. Verbose level = 0. Wayland environment detected: no
+08:28:42.638197 main      Service: VMSVGA display assistant
+** Message: 09:28:42.822: main.vala:101: Session is LXDE
+** Message: 09:28:42.822: main.vala:102: DE is LXDE
+** Message: 09:28:43.138: main.vala:133: log directory: /home/maria-profesora/.cache/lxsession/LXDE
+** Message: 09:28:43.138: main.vala:134: log path: /home/maria-profesora/.cache/lxsession/LXDE/run.log

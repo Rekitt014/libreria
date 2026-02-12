@@ -1,0 +1,1304 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; object-src 'none'; script-src resource: chrome:; connect-src https:; img-src https: data: blob: chrome:; style-src 'unsafe-inline';">
+    <meta name="color-scheme" content="light dark">
+    <title data-l10n-id="newtab-page-title"></title>
+    <link rel="icon" type="image/png" href="chrome://branding/content/icon32.png"/>
+    <link rel="localization" href="branding/brand.ftl" />
+    <link rel="localization" href="toolkit/branding/brandings.ftl" />
+    <link rel="localization" href="browser/newtab/newtab.ftl" />
+    <link rel="stylesheet" href="chrome://global/skin/design-system/tokens-brand.css">
+    <link rel="stylesheet" href="chrome://browser/content/contentSearchUI.css" />
+    <link rel="stylesheet" href="chrome://activity-stream/content/css/activity-stream.css" />
+  </head>
+  <!-- Cached: Thu, 15 Jan 2026 14:17:58 GMT -->
+  <body class="activity-stream">
+    <div id="header-asrouter-container" role="presentation"></div>
+    <div id="root">
+      <div><menu class="personalizeButtonWrapper"><span><button class="icon icon-settings personalize-button" data-l10n-id="newtab-personalize-icon-label"></button><div class="customize-menu" role="dialog" data-l10n-id="newtab-personalize-dialog-label"><div class="close-button-wrapper"><button class="close-button" data-l10n-id="newtab-custom-close-button"></button></div><div class="home-section"><div id="shortcuts-section" class="section"><moz-toggle id="shortcuts-toggle" pressed="true" onToggle="function() {
+    [native code]
+}" data-preference="feeds.topsites" data-eventSource="TOP_SITES" data-l10n-id="newtab-custom-shortcuts-toggle" data-l10n-attrs="label, description"></moz-toggle><div><div class="more-info-top-wrapper"><div class="more-information"><select id="row-selector" class="selector" name="row-count" data-preference="topSitesRows" aria-labelledby="custom-shortcuts-title"><option selected="" value="1" data-l10n-id="newtab-custom-row-selector" data-l10n-args="{&quot;num&quot;: 1}"></option><option value="2" data-l10n-id="newtab-custom-row-selector" data-l10n-args="{&quot;num&quot;: 2}"></option><option value="3" data-l10n-id="newtab-custom-row-selector" data-l10n-args="{&quot;num&quot;: 3}"></option><option value="4" data-l10n-id="newtab-custom-row-selector" data-l10n-args="{&quot;num&quot;: 4}"></option></select><div class="check-wrapper" role="presentation"><input type="checkbox" id="sponsored-shortcuts" class="sponsored-checkbox" checked="" data-preference="showSponsoredTopSites" data-eventSource="SPONSORED_TOP_SITES"/><label class="sponsored" for="sponsored-shortcuts" data-l10n-id="newtab-custom-sponsored-sites"></label></div></div></div></div></div><div id="pocket-section" class="section"><label class="switch"><moz-toggle id="pocket-toggle" pressed="true" onToggle="function() {
+    [native code]
+}" aria-describedby="custom-pocket-subtitle" data-preference="feeds.section.topstories" data-eventSource="TOP_STORIES" data-l10n-id="newtab-custom-stories-toggle" data-l10n-attrs="label, description"></moz-toggle></label><div><div class="more-info-pocket-wrapper"><div class="more-information"><div class="check-wrapper" role="presentation"><input type="checkbox" id="sponsored-pocket" class="sponsored-checkbox" checked="" data-preference="showSponsored" data-eventSource="POCKET_SPOCS"/><label class="sponsored" for="sponsored-pocket" data-l10n-id="newtab-custom-pocket-sponsored"></label></div></div></div></div></div><div id="recent-section" class="section"><label class="switch"><moz-toggle id="highlights-toggle" onToggle="function() {
+    [native code]
+}" data-preference="feeds.section.highlights" data-eventSource="HIGHLIGHTS" data-l10n-id="newtab-custom-recent-toggle" data-l10n-attrs="label, description"></moz-toggle></label></div><span class="divider" role="separator"></span><div><button id="settings-link" class="external-link" data-l10n-id="newtab-custom-settings"></button></div></div></div></span></menu><div class="outer-wrapper ds-outer-wrapper-search-alignment ds-outer-wrapper-breakpoint-override visible-logo"><main><div class="non-collapsible-section"><div class="search-wrapper"><div class="logo-and-wordmark"><div class="logo"></div><div class="wordmark"></div></div><div class="search-inner-wrapper"><button class="search-handoff-button" tabindex="-1"><div class="fake-textbox"></div><input type="search" class="fake-editable" tabindex="-1" aria-hidden="true"/><div class="fake-caret"></div></button></div></div></div><div class="body-wrapper on"><div class="discovery-stream ds-layout"><div class="ds-column ds-column-12"><div class="ds-column-grid"><div><div class="ds-top-sites"><section class="collapsible-section top-sites" data-section-id="topsites"><div class="section-top-bar"><h3 class="section-title-container " style="visibility:hidden"><span class="section-title"><span data-l10n-id="newtab-section-header-topsites"></span></span><span class="learn-more-link-wrapper"></span></h3></div><div><ul class="top-sites-list"><li class="top-site-outer placeholder  "><div class="top-site-inner"><a class="top-site-button" tabindex="0" draggable="true" data-is-sponsored-link="false"><div class="tile" aria-hidden="true"><div class="icon-wrapper"><div class=""></div></div></div><div class="title"><span dir="auto"><br/></span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer placeholder  "><div class="top-site-inner"><a class="top-site-button" tabindex="0" draggable="true" data-is-sponsored-link="false"><div class="tile" aria-hidden="true"><div class="icon-wrapper"><div class=""></div></div></div><div class="title"><span dir="auto"><br/></span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer placeholder  "><div class="top-site-inner"><a class="top-site-button" tabindex="0" draggable="true" data-is-sponsored-link="false"><div class="tile" aria-hidden="true"><div class="icon-wrapper"><div class=""></div></div></div><div class="title"><span dir="auto"><br/></span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://www.wikipedia.org/" tabindex="0" draggable="true" data-is-sponsored-link="false"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="W"><div class="top-site-icon rich-icon" style="background-image:url(chrome://activity-stream/content/data/content/tippytop/images/wikipedia-org@2x.png)"></div></div></div><div class="title"><span dir="auto">Wikipedia</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Wikipedia&quot;}" class="context-menu-button icon"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://www.youtube.com/" tabindex="0" draggable="true" data-is-sponsored-link="false"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="Y"><div class="top-site-icon rich-icon" style="background-image:url(chrome://activity-stream/content/data/content/tippytop/images/youtube-com@2x.png)"></div></div></div><div class="title"><span dir="auto">YouTube</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;YouTube&quot;}" class="context-menu-button icon"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://www.reddit.com/" tabindex="0" draggable="true" data-is-sponsored-link="false"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="R"><div class="top-site-icon rich-icon" style="background-image:url(chrome://activity-stream/content/data/content/tippytop/images/reddit-com@2x.png)"></div></div></div><div class="title"><span dir="auto">Reddit</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Reddit&quot;}" class="context-menu-button icon"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer hide-for-narrow"><div class="top-site-inner"><a class="top-site-button" href="https://addons.mozilla.org/" tabindex="0" draggable="true" data-is-sponsored-link="false"><div class="tile" aria-hidden="true"><div class="icon-wrapper letter-fallback" data-fallback="A" style="background-color:#FF7139"><div class=""></div></div></div><div class="title"><span dir="auto">Add-ons for Firefox</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Add-ons for Firefox&quot;}" class="context-menu-button icon"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer placeholder hide-for-narrow add-button"><div class="top-site-inner"><a class="top-site-button" tabindex="0" draggable="true" data-is-sponsored-link="false"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="n"><div class=""></div></div></div><div class="title"><span dir="auto" data-l10n-id="newtab-topsites-add-shortcut-label">newtab-topsites-add-shortcut-label</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div class="topsite-impression-observer"></div></div></li></ul><div class="edit-topsites-wrapper"></div></div></section></div></div></div></div><style data-styles="[[null]]"></style></div><section class="collapsible-section ds-layout" data-section-id="topstories"><div class="section-top-bar"><h3 class="section-title-container "><span class="section-title"><span data-l10n-id="newtab-section-header-stories"></span></span><span class="learn-more-link-wrapper"><span class="learn-more-link"><a href="https://getpocket.com/firefox/new_tab_learn_more" data-l10n-id="newtab-pocket-learn-more"></a></span></span></h3></div><div><div class="discovery-stream ds-layout"><div class="ds-column ds-column-12"><div class="ds-column-grid"><div><div><div class="ds-card-grid    ds-card-grid-include-descriptions "><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/fe7f28b1-0ac4-4378-a60a-1b8b17c7c66e.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffe7f28b1-0ac4-4378-a60a-1b8b17c7c66e.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffe7f28b1-0ac4-4378-a60a-1b8b17c7c66e.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffe7f28b1-0ac4-4378-a60a-1b8b17c7c66e.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffe7f28b1-0ac4-4378-a60a-1b8b17c7c66e.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffe7f28b1-0ac4-4378-a60a-1b8b17c7c66e.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffe7f28b1-0ac4-4378-a60a-1b8b17c7c66e.jpeg 404w"/></picture></div><a href="https://www.20minutos.es/deportes/futbol/albacete-real-madrid-copa-rey-directo-debut-arbeloa-ultima-hora-goles-resultado-los-octavos-final_6921280_6.html?utm_source=firefox-newtab-es-es" title="Batacazo del Madrid en el debut de Arbeloa: eliminado de la Copa del Rey por el Albacete con un gol en el último segundo" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">20minutos</p><header class="title clamp">Batacazo del Madrid en el debut de Arbeloa: eliminado de la Copa del Rey por el Albacete con un gol en el último segundo</header><p class="excerpt clamp">El conjunto blanco dejó una pobre imagen en el Carlos Belmonte, donde nunca llegó a ir por delante en el marcador, y se despide del torneo del KO en octavos de final.</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Batacazo del Madrid en el debut de Arbeloa: eliminado de la Copa del Rey por el Albacete con un gol en el último segundo&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/b0a10c06-fa85-4683-8f63-5e9df5a61f70.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0a10c06-fa85-4683-8f63-5e9df5a61f70.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0a10c06-fa85-4683-8f63-5e9df5a61f70.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0a10c06-fa85-4683-8f63-5e9df5a61f70.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0a10c06-fa85-4683-8f63-5e9df5a61f70.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0a10c06-fa85-4683-8f63-5e9df5a61f70.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0a10c06-fa85-4683-8f63-5e9df5a61f70.jpeg 404w"/></picture></div><a href="https://www.trendencias.com/silver/caroline-idiens-experta-fitness-te-duelen-rodillas-cuando-haces-sentadillas-munecas-cuando-haces-planchas-flexiones-no-hagas-porque-hay-alternativas?utm_source=firefox-newtab-es-es" title="Caroline Idiens, experta en fitness: &quot;Si te duelen las rodillas cuando haces sentadillas, o las muñecas cuando haces planchas o flexiones, no las hagas porque hay alternativas&quot;" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">Trendencias</p><header class="title clamp">Caroline Idiens, experta en fitness: &quot;Si te duelen las rodillas cuando haces sentadillas, o las muñecas cuando haces planchas o flexiones, no las hagas porque hay alternativas&quot;</header><p class="excerpt clamp">Es más habitual de lo que pensamos que muchas personas que comienzan a hacer ejercicio, sobre todo a mediana edad, normalicen las molestias físicas en el...</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Caroline Idiens, experta en fitness: \&quot;Si te duelen las rodillas cuando haces sentadillas, o las muñecas cuando haces planchas o flexiones, no las hagas porque hay alternativas\&quot;&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/9f79befd-3f1b-47af-ab6c-8f4d2a4fb7a0.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9f79befd-3f1b-47af-ab6c-8f4d2a4fb7a0.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9f79befd-3f1b-47af-ab6c-8f4d2a4fb7a0.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9f79befd-3f1b-47af-ab6c-8f4d2a4fb7a0.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9f79befd-3f1b-47af-ab6c-8f4d2a4fb7a0.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9f79befd-3f1b-47af-ab6c-8f4d2a4fb7a0.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9f79befd-3f1b-47af-ab6c-8f4d2a4fb7a0.jpeg 404w"/></picture></div><a href="https://www.mundodeportivo.com/pulso/20260114/1002553273/carlos-gonzalez-pediatra-hay-obsesion-ninos-aprender-compartir-nuestra-sociedad-nadie-comparte-dct.html?utm_source=firefox-newtab-es-es" title="Carlos González, pediatra: &quot;Hay como una especie de obsesión de que los niños tienen que aprender a compartir, cuando en nuestra sociedad casi nadie comparte nada&quot;" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">Mundo Deportivo</p><header class="title clamp">Carlos González, pediatra: &quot;Hay como una especie de obsesión de que los niños tienen que aprender a compartir, cuando en nuestra sociedad casi nadie comparte nada&quot;</header><p class="excerpt clamp">La crianza de un hijo no es nada fácil, pero todavía se complica más con la llegada de otro bebé. El pediatra Carlos González, conocido en redes sociales como</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Carlos González, pediatra: \&quot;Hay como una especie de obsesión de que los niños tienen que aprender a compartir, cuando en nuestra sociedad casi nadie comparte nada\&quot;&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/f4ca37e0-7c97-4c91-b7eb-e4a5c53a4f24.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ff4ca37e0-7c97-4c91-b7eb-e4a5c53a4f24.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ff4ca37e0-7c97-4c91-b7eb-e4a5c53a4f24.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ff4ca37e0-7c97-4c91-b7eb-e4a5c53a4f24.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ff4ca37e0-7c97-4c91-b7eb-e4a5c53a4f24.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ff4ca37e0-7c97-4c91-b7eb-e4a5c53a4f24.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ff4ca37e0-7c97-4c91-b7eb-e4a5c53a4f24.jpeg 404w"/></picture></div><a href="https://www.revistagq.com/articulo/las-temporadas-de-stranger-things-ordenadas-de-peor-a-mejor-definitivamente?utm_source=firefox-newtab-es-es" title="Las temporadas de Stranger Things ordenadas de peor a mejor definitivamente" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">GQ</p><header class="title clamp">Las temporadas de Stranger Things ordenadas de peor a mejor definitivamente</header><p class="excerpt clamp">Sí, la peor es la que estás pensando en estos momentos…</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Las temporadas de Stranger Things ordenadas de peor a mejor definitivamente&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/fa99c3c8-ad67-419e-a5e5-486bf64827c1.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffa99c3c8-ad67-419e-a5e5-486bf64827c1.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffa99c3c8-ad67-419e-a5e5-486bf64827c1.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffa99c3c8-ad67-419e-a5e5-486bf64827c1.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffa99c3c8-ad67-419e-a5e5-486bf64827c1.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffa99c3c8-ad67-419e-a5e5-486bf64827c1.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Ffa99c3c8-ad67-419e-a5e5-486bf64827c1.jpeg 404w"/></picture></div><a href="https://es.euronews.com/2026/01/14/espana-pide-ciudadanos-salir-iran-eeuu-evacua-tropas-qatar?utm_source=firefox-newtab-es-es" title="España pide a sus ciudadanos salir de Irán mientras EE.UU. evacúa tropas de Qatar" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">Euronews Español</p><header class="title clamp">España pide a sus ciudadanos salir de Irán mientras EE.UU. evacúa tropas de Qatar</header><p class="excerpt clamp">El Gobierno español recomienda a sus ciudadanos abandonar Irán ante el deterioro de la seguridad, mientras Estados Unidos evacúa tropas de sus bases en Qatar por el riesgo de una escalada militar.</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;España pide a sus ciudadanos salir de Irán mientras EE.UU. evacúa tropas de Qatar&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/9b24620b-93b4-4e88-b0fa-5ad9f07deef0.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9b24620b-93b4-4e88-b0fa-5ad9f07deef0.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9b24620b-93b4-4e88-b0fa-5ad9f07deef0.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9b24620b-93b4-4e88-b0fa-5ad9f07deef0.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9b24620b-93b4-4e88-b0fa-5ad9f07deef0.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9b24620b-93b4-4e88-b0fa-5ad9f07deef0.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9b24620b-93b4-4e88-b0fa-5ad9f07deef0.jpeg 404w"/></picture></div><a href="https://www.bbc.com/mundo/articles/c87r3n552rno?utm_source=firefox-newtab-es-es" title="Qué países de América Latina están en la lista de 75 a los que EE.UU. congela la tramitación de visas de inmigrantes" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">BBC</p><header class="title clamp">Qué países de América Latina están en la lista de 75 a los que EE.UU. congela la tramitación de visas de inmigrantes</header><p class="excerpt clamp">Un portavoz del Departamento de Estado dijo que la suspensión comenzará el 21 de enero y que la medida busca que se nieguen visas a personas que puedan depender de recursos públicos en algún punto.</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Qué países de América Latina están en la lista de 75 a los que EE.UU. congela la tramitación de visas de inmigrantes&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/748b8629-6b2b-4ddf-b138-8ec22648c815.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F748b8629-6b2b-4ddf-b138-8ec22648c815.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F748b8629-6b2b-4ddf-b138-8ec22648c815.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F748b8629-6b2b-4ddf-b138-8ec22648c815.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F748b8629-6b2b-4ddf-b138-8ec22648c815.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F748b8629-6b2b-4ddf-b138-8ec22648c815.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F748b8629-6b2b-4ddf-b138-8ec22648c815.jpeg 404w"/></picture></div><a href="https://www.mundodeportivo.com/economia-hogar/20260111/1002599294/tostadora-microondas-electrodomestico-nunca-debes-dejar-enchufado-tormenta-electrica-smd.html?utm_source=firefox-newtab-es-es" title="El electrodoméstico que nunca debes dejar enchufado durante una tormenta" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">Mundo Deportivo</p><header class="title clamp">El electrodoméstico que nunca debes dejar enchufado durante una tormenta</header><p class="excerpt clamp">Durante una tormenta eléctrica, los electrodomésticos enchufados quedan expuestos a una serie de riesgos que no siempre vemos, pero que pueden causar daños muy</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;El electrodoméstico que nunca debes dejar enchufado durante una tormenta&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/711cd7a9-e002-4761-b4d4-1803bf9f9efb.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F711cd7a9-e002-4761-b4d4-1803bf9f9efb.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F711cd7a9-e002-4761-b4d4-1803bf9f9efb.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F711cd7a9-e002-4761-b4d4-1803bf9f9efb.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F711cd7a9-e002-4761-b4d4-1803bf9f9efb.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F711cd7a9-e002-4761-b4d4-1803bf9f9efb.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F711cd7a9-e002-4761-b4d4-1803bf9f9efb.jpeg 404w"/></picture></div><a href="https://www.revistagq.com/articulo/oriol-rosell-entrevista-matar-al-papito?utm_source=firefox-newtab-es-es" title="¿No te gusta el reguetón? Oriol Rosell sabe por qué (y te lo cuenta)" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">GQ</p><header class="title clamp">¿No te gusta el reguetón? Oriol Rosell sabe por qué (y te lo cuenta)</header><p class="excerpt clamp">Recurriendo a la ayuda de figuras como Freud y Bad Bunny, Oriol Rosell te explica de una vez por todas por qué el reguetón no es lo tuyo, mientras que a tus hijos o tus hermanos pequeños les fascina.</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;¿No te gusta el reguetón? Oriol Rosell sabe por qué (y te lo cuenta)&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/685dcbf2-6c91-40db-a80e-5d14a0102482.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F685dcbf2-6c91-40db-a80e-5d14a0102482.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F685dcbf2-6c91-40db-a80e-5d14a0102482.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F685dcbf2-6c91-40db-a80e-5d14a0102482.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F685dcbf2-6c91-40db-a80e-5d14a0102482.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F685dcbf2-6c91-40db-a80e-5d14a0102482.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F685dcbf2-6c91-40db-a80e-5d14a0102482.jpeg 404w"/></picture></div><a href="https://www.directoalpaladar.com/viajes/paparajotes-tortas-dulce-tipico-murcia-tradicional-simple-como-desconocido-resto-espana?utm_source=firefox-newtab-es-es" title="Ni paparajotes, ni tortas: el dulce típico de Murcia más tradicional es tan simple como desconocido en el resto de España" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">Directo al Paladar</p><header class="title clamp">Ni paparajotes, ni tortas: el dulce típico de Murcia más tradicional es tan simple como desconocido en el resto de España</header><p class="excerpt clamp">Cremoso y crujiente a la vez, irresistible en su formato habitual de dimensiones gigantescas y con un aspecto tan suculento como simple en su composición....</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Ni paparajotes, ni tortas: el dulce típico de Murcia más tradicional es tan simple como desconocido en el resto de España&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/9e7b1953-37ea-483f-b71b-1571cb10a0e5.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9e7b1953-37ea-483f-b71b-1571cb10a0e5.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9e7b1953-37ea-483f-b71b-1571cb10a0e5.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9e7b1953-37ea-483f-b71b-1571cb10a0e5.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9e7b1953-37ea-483f-b71b-1571cb10a0e5.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9e7b1953-37ea-483f-b71b-1571cb10a0e5.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9e7b1953-37ea-483f-b71b-1571cb10a0e5.jpeg 404w"/></picture></div><a href="https://www.nationalgeographicla.com/historia/2026/01/la-historia-olvidada-del-hijo-de-william-shakespeare-la-muerte-que-pudo-cambiar-la-tragedia-mas-famosa-del-mundo?utm_source=firefox-newtab-es-es" title="La historia olvidada del hijo de William Shakespeare: la muerte que pudo cambiar la tragedia más famosa del mundo" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">National Geographic</p><header class="title clamp">La historia olvidada del hijo de William Shakespeare: la muerte que pudo cambiar la tragedia más famosa del mundo</header><p class="excerpt clamp">Aunque se sabe poco sobre la vida del único hijo de William Shakespeare, los historiadores afirman que su prematura muerte pudo haber influido en las obras más famosas del bardo.</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;La historia olvidada del hijo de William Shakespeare: la muerte que pudo cambiar la tragedia más famosa del mundo&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/9c670170-af17-4931-a458-ad5b02cbaa3b.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9c670170-af17-4931-a458-ad5b02cbaa3b.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9c670170-af17-4931-a458-ad5b02cbaa3b.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9c670170-af17-4931-a458-ad5b02cbaa3b.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9c670170-af17-4931-a458-ad5b02cbaa3b.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9c670170-af17-4931-a458-ad5b02cbaa3b.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9c670170-af17-4931-a458-ad5b02cbaa3b.jpeg 404w"/></picture></div><a href="https://www.revistaad.es/articulos/mick-jagger-chateau-francia?utm_source=firefox-newtab-es-es" title="20 hectáreas de jardín, vistas al valle de Loira y hasta una pagoda japonesa: así es el espectacular ‘château’ de Mick Jagger al que vuelve cada año para celebrar su cumpleaños" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">AD</p><header class="title clamp">20 hectáreas de jardín, vistas al valle de Loira y hasta una pagoda japonesa: así es el espectacular ‘château’ de Mick Jagger al que vuelve cada año para celebrar su cumpleaños</header><p class="excerpt clamp">Lejos de los focos, Mick Jagger encuentra refugio en el castillo de Fourchette, el lugar donde el líder de The Rolling Stones cambia el ritmo del rock por el de la vida sencilla.</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;20 hectáreas de jardín, vistas al valle de Loira y hasta una pagoda japonesa: así es el espectacular ‘château’ de Mick Jagger al que vuelve cada año para celebrar su cumpleaños&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/e8181df6-d389-4795-a33f-e957d485346d.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe8181df6-d389-4795-a33f-e957d485346d.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe8181df6-d389-4795-a33f-e957d485346d.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe8181df6-d389-4795-a33f-e957d485346d.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe8181df6-d389-4795-a33f-e957d485346d.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe8181df6-d389-4795-a33f-e957d485346d.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe8181df6-d389-4795-a33f-e957d485346d.jpeg 404w"/></picture></div><a href="https://www.eleconomista.es/transportes-turismo/noticias/13725733/01/26/ryanair-aumenta-su-dominio-en-espana-con-record-de-pasajeros-en-pleno-enfrentamiento-con-aena.html?utm_source=firefox-newtab-es-es" title="Ryanair aumenta su dominio en España con récord de pasajeros en pleno enfrentamiento con Aena" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">elEconomista.es</p><header class="title clamp">Ryanair aumenta su dominio en España con récord de pasajeros en pleno enfrentamiento con Aena</header><p class="excerpt clamp">Más pasajeros, más cuota de mercado y mayor velocidad de crecimiento respecto a sus competidores. Son las cifras que la aerolínea Ryanair luce tras cerrar 2025 con números récord. </p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Ryanair aumenta su dominio en España con récord de pasajeros en pleno enfrentamiento con Aena&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/b0023a8f-1739-41be-8373-a1b7aa93919d.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0023a8f-1739-41be-8373-a1b7aa93919d.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0023a8f-1739-41be-8373-a1b7aa93919d.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0023a8f-1739-41be-8373-a1b7aa93919d.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0023a8f-1739-41be-8373-a1b7aa93919d.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0023a8f-1739-41be-8373-a1b7aa93919d.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fb0023a8f-1739-41be-8373-a1b7aa93919d.jpeg 404w"/></picture></div><a href="https://www.xataka.com/movilidad/tren-se-esta-comiendo-al-avion-espana-motivo-muy-sencillo-aeropuertos-nos-agotan?utm_source=firefox-newtab-es-es" title="El tren se está comiendo al avión en España por un motivo muy sencillo: los aeropuertos nos agotan" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">Xataka</p><header class="title clamp">El tren se está comiendo al avión en España por un motivo muy sencillo: los aeropuertos nos agotan</header><p class="excerpt clamp">A pesar de que Renfe nos ha dado unos meses un tanto tortuosos en cuanto a su servicio y a los retrasos del AVE, lo cierto es que el tren sigue siendo un...</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;El tren se está comiendo al avión en España por un motivo muy sencillo: los aeropuertos nos agotan&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/0a798338-ff5e-45f8-a45b-a46246a8ca72.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F0a798338-ff5e-45f8-a45b-a46246a8ca72.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F0a798338-ff5e-45f8-a45b-a46246a8ca72.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F0a798338-ff5e-45f8-a45b-a46246a8ca72.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F0a798338-ff5e-45f8-a45b-a46246a8ca72.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F0a798338-ff5e-45f8-a45b-a46246a8ca72.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F0a798338-ff5e-45f8-a45b-a46246a8ca72.jpeg 404w"/></picture></div><a href="https://www.vogue.es/articulos/scripting-practica-manifestacion-viral-analisis?utm_source=firefox-newtab-es-es" title="¿Qué es el ‘scripting’? La práctica de manifestación que se ha vuelto viral" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">Vogue</p><header class="title clamp">¿Qué es el ‘scripting’? La práctica de manifestación que se ha vuelto viral</header><p class="excerpt clamp">Una técnica llena de ventajas, ideal para quienes quieren arrancar el año con intención, foco y presencia</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;¿Qué es el ‘scripting’? La práctica de manifestación que se ha vuelto viral&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/4b0d8ddd-fa37-4b49-be0a-fbb62e0bae72.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F4b0d8ddd-fa37-4b49-be0a-fbb62e0bae72.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F4b0d8ddd-fa37-4b49-be0a-fbb62e0bae72.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F4b0d8ddd-fa37-4b49-be0a-fbb62e0bae72.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F4b0d8ddd-fa37-4b49-be0a-fbb62e0bae72.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F4b0d8ddd-fa37-4b49-be0a-fbb62e0bae72.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F4b0d8ddd-fa37-4b49-be0a-fbb62e0bae72.jpeg 404w"/></picture></div><a href="https://www.elle.com/es/living/viajes/a69995917/capadocia-burgalesa-cuevas-edad-media/?utm_source=firefox-newtab-es-es" title="Esta preciosa región de Burgos que casi nadie conoce está llena de cuevas medievales y es perfecta para una escapada de invierno" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">ELLE</p><header class="title clamp">Esta preciosa región de Burgos que casi nadie conoce está llena de cuevas medievales y es perfecta para una escapada de invierno</header><p class="excerpt clamp">Una preciosa región a conocer llena de cuevas rupestres que se habitaron en la Edad Media.</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Esta preciosa región de Burgos que casi nadie conoce está llena de cuevas medievales y es perfecta para una escapada de invierno&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/a6e4e492-a07c-4d3e-9fa4-1cd59ac0aff7.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fa6e4e492-a07c-4d3e-9fa4-1cd59ac0aff7.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fa6e4e492-a07c-4d3e-9fa4-1cd59ac0aff7.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fa6e4e492-a07c-4d3e-9fa4-1cd59ac0aff7.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fa6e4e492-a07c-4d3e-9fa4-1cd59ac0aff7.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fa6e4e492-a07c-4d3e-9fa4-1cd59ac0aff7.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fa6e4e492-a07c-4d3e-9fa4-1cd59ac0aff7.jpeg 404w"/></picture></div><a href="https://www.lavanguardia.com/magazine/protagonistas/20260114/11436752/yuja-wang-primer-concierto-chopin-primer-amor.html?utm_source=firefox-newtab-es-es" title="Yuja Wang: “El primer concierto de Chopin es como el primer amor”" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">La Vanguardia</p><header class="title clamp">Yuja Wang: “El primer concierto de Chopin es como el primer amor”</header><p class="excerpt clamp">La pianista clásica describe la búsqueda de nuevos desafíos al iniciar su nueva gira mundial, hoy en el Palau de la Música</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Yuja Wang: “El primer concierto de Chopin es como el primer amor”&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/929c241a-03b6-4c0b-9d69-13e093d728da.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F929c241a-03b6-4c0b-9d69-13e093d728da.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F929c241a-03b6-4c0b-9d69-13e093d728da.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F929c241a-03b6-4c0b-9d69-13e093d728da.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F929c241a-03b6-4c0b-9d69-13e093d728da.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F929c241a-03b6-4c0b-9d69-13e093d728da.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F929c241a-03b6-4c0b-9d69-13e093d728da.jpeg 404w"/></picture></div><a href="https://www.ondacero.es/elecciones/aragon/como-votar-correo-elecciones-aragon-fechas-limite-depositar-papeleta_2026011369661251be7ae37724c1b69f.html?utm_source=firefox-newtab-es-es" title="Cómo votar por correo en las elecciones de Aragón: las fechas límite para depositar la papeleta" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">Onda Cero</p><header class="title clamp">Cómo votar por correo en las elecciones de Aragón: las fechas límite para depositar la papeleta</header><p class="excerpt clamp">Si optas por votar por correo, no podrás votar presencialmente el día de las elecciones.</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Cómo votar por correo en las elecciones de Aragón: las fechas límite para depositar la papeleta&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/6d9218c4-5465-4ebb-bc07-994238dd6086.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F6d9218c4-5465-4ebb-bc07-994238dd6086.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F6d9218c4-5465-4ebb-bc07-994238dd6086.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F6d9218c4-5465-4ebb-bc07-994238dd6086.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F6d9218c4-5465-4ebb-bc07-994238dd6086.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F6d9218c4-5465-4ebb-bc07-994238dd6086.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F6d9218c4-5465-4ebb-bc07-994238dd6086.jpeg 404w"/></picture></div><a href="https://www.rtve.es/noticias/20260114/futuro-groenlandia-conclave-crucial-dinamarca-eeuu-casa-blanca/16894381.shtml?utm_source=firefox-newtab-es-es" title="Dinamarca crea un grupo de contacto sobre Groenlandia ante las diferencias con EE.UU. y sus aliados enviarán tropas" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">RTVE</p><header class="title clamp">Dinamarca crea un grupo de contacto sobre Groenlandia ante las diferencias con EE.UU. y sus aliados enviarán tropas</header><p class="excerpt clamp">Dinamarca crea un grupo de contacto sobre Groenlandia ante las diferencias con EE.UU. y sus aliados enviarán tropas</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Dinamarca crea un grupo de contacto sobre Groenlandia ante las diferencias con EE.UU. y sus aliados enviarán tropas&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/9624e763-77cf-464b-b382-e51e2345f6ba.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9624e763-77cf-464b-b382-e51e2345f6ba.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9624e763-77cf-464b-b382-e51e2345f6ba.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9624e763-77cf-464b-b382-e51e2345f6ba.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9624e763-77cf-464b-b382-e51e2345f6ba.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9624e763-77cf-464b-b382-e51e2345f6ba.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F9624e763-77cf-464b-b382-e51e2345f6ba.jpeg 404w"/></picture></div><a href="https://es.knowablemagazine.org/content/articulo/tecnologia/2026/por-que-los-robots-no-pueden-doblar-ropa?utm_source=firefox-newtab-es-es" title="¿Necesita doblar la ropa? No se lo pida a un robot" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">Knowable en Español</p><header class="title clamp">¿Necesita doblar la ropa? No se lo pida a un robot</header><p class="excerpt clamp">Para esta tarea, el toque humano sigue superando a las máquinas. Pero quizá no por mucho tiempo.</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;¿Necesita doblar la ropa? No se lo pida a un robot&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/e5f181d2-652b-4d2e-a426-ad7313db7b58.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe5f181d2-652b-4d2e-a426-ad7313db7b58.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe5f181d2-652b-4d2e-a426-ad7313db7b58.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe5f181d2-652b-4d2e-a426-ad7313db7b58.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe5f181d2-652b-4d2e-a426-ad7313db7b58.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe5f181d2-652b-4d2e-a426-ad7313db7b58.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2Fe5f181d2-652b-4d2e-a426-ad7313db7b58.jpeg 404w"/></picture></div><a href="https://www.traveler.es/articulos/los-destinos-a-los-que-no-podras-viajar-en-2026?utm_source=firefox-newtab-es-es" title="Los destinos a los que no podrás viajar en 2026" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">Condé Nast Traveler</p><header class="title clamp">Los destinos a los que no podrás viajar en 2026</header><p class="excerpt clamp">Porque han desaparecido, porque han cerrado sus puertas o porque tienen nuevas normas de acceso, a estos destinos no podrás viajar este año. Si estabas pensando hacerlo, es el momento de cambiar de planes.</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Los destinos a los que no podrás viajar en 2026&quot;}" class="context-menu-button icon"></button></div></div></div></article><article class="ds-card   ds-card-title-lines-3 ds-card-desc-lines-3  "><div class="img-wrapper"><picture class="ds-image
+       img
+      
+      
+    "><img loading="lazy" crossorigin="anonymous" sizes="(min-width: 1122px) 296px,(min-width: 866px) 218px,(max-width: 610px) 202px,202px" src="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/486eba40-4e4c-4fbe-90ef-7ac400a5fe55.jpeg" srcSet="https://img-getpocket.cdn.mozilla.net/296x148/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F486eba40-4e4c-4fbe-90ef-7ac400a5fe55.jpeg 296w,https://img-getpocket.cdn.mozilla.net/592x296/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F486eba40-4e4c-4fbe-90ef-7ac400a5fe55.jpeg 592w,https://img-getpocket.cdn.mozilla.net/218x109/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F486eba40-4e4c-4fbe-90ef-7ac400a5fe55.jpeg 218w,https://img-getpocket.cdn.mozilla.net/436x218/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F486eba40-4e4c-4fbe-90ef-7ac400a5fe55.jpeg 436w,https://img-getpocket.cdn.mozilla.net/202x101/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F486eba40-4e4c-4fbe-90ef-7ac400a5fe55.jpeg 202w,https://img-getpocket.cdn.mozilla.net/404x202/filters:format(jpeg):quality(60):no_upscale():strip_exif()/https%3A%2F%2Fs3.us-east-1.amazonaws.com%2Fpocket-curatedcorpusapi-prod-images%2F486eba40-4e4c-4fbe-90ef-7ac400a5fe55.jpeg 404w"/></picture></div><a href="https://miarevista.okdiario.com/recetas/crema-hinojo-patata-receta-deliciosa.html?utm_source=firefox-newtab-es-es" title="Esta crema de patata con hinojo es perfecta para disfrutar de un plato de cuchara ligero en invierno (y muy fácil de hacer)" class="ds-card-link"><div class="impression-observer"></div></a><div class="meta"><div class="info-wrap"><p class="source clamp">Mia</p><header class="title clamp">Esta crema de patata con hinojo es perfecta para disfrutar de un plato de cuchara ligero en invierno (y muy fácil de hacer)</header><p class="excerpt clamp">La patata y el hinojo crean un tándem perfecto en el paladar que refresca y, al mismo tiempo, apetece en invierno.</p></div></div><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><button class="card-stp-button"><span class="story-badge-icon icon icon-pocket-save"></span><span data-l10n-id="newtab-pocket-save"></span></button><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Esta crema de patata con hinojo es perfecta para disfrutar de un plato de cuchara ligero en invierno (y muy fácil de hacer)&quot;}" class="context-menu-button icon"></button></div></div></div></article></div></div></div><div><div class="ds-navigation ds-navigation-left-align "><a href="https://www.mozilla.org/privacy/firefox/#recommend-relevant-content" class="ds-navigation-privacy"><span data-l10n-id="newtab-section-menu-privacy-notice"></span></a></div></div></div></div><style data-styles="[[null,{&quot;.ds-navigation&quot;:&quot;margin-top: -10px;&quot;}]]"></style></div></div></section><div class="discovery-stream ds-layout"><div class="ds-column ds-column-12"><div class="ds-column-grid"><div></div></div></div><style data-styles="[[null]]"></style></div></div></main><aside></aside></div></div>
+    </div>
+    <div id="footer-asrouter-container" role="presentation"></div>
+    <script src="about:home?jscache"></script>
+    <script async type="module" src="chrome://global/content/elements/moz-toggle.mjs"></script>
+  </body>
+</html>
+window.__FROM_STARTUP_CACHE__ = true;
+window.__STARTUP_STATE__ = {
+	"TopSites": {
+		"initialized": true,
+		"rows": [
+			{
+				"isDefault": true,
+				"url": "https://www.amazon.es/?tag=admarketpl0c0-21&ref=pd_sl_048c93daed2aa79d780f71bb9694a20193a13c5c5ff5a0325b99f794&mfadid=adm",
+				"hostname": "amazon",
+				"sendAttributionRequest": false,
+				"label": "Amazon",
+				"show_sponsored_label": true,
+				"sponsored_position": 1,
+				"sponsored_click_url": "https://bridge.pdx1.admarketplace.net/ctp?version=1.0.0&encp=jnEYxmwVJQkX5QbUftINI%3DwqgClnxGEkgClr4QLk4QHm4p8ZfQqnHnwqI%3DEYD%3DcYHFdZgF49DnIQfRNnCD334cwPirvi3kITFq36icwDHZEi3%3DfkCDjIfkdGBnwgEcqdCqjcsDdl3CE4fqEaCC74fEwPEndiiwI%2FCD34sD_GBCEgEdqZCd337ReOgClWftaW7REkiCkX7RERiCkY7ndZj9eKiF3agCbnirjvIpkZ4CxXfCLY4ZfnxGEwxRwvIpkY4ZbXfCbafZLdfQld1Cfa4CHnJG4kjpkW7R7kHnWzIncTxmDnx93kiF2zftIqx%3D4vIpkW7ncWfZd13clXCw3cjldCf9wfEclWCw3EslXCfpefE%3DjkCEfWslXCfFIHsnTXCRv7sl_PCGjHjYIQj9wvIpkX1BIQxnEvIpkafp2_7ReTiF2zfCbW4YIqxreOiF2zfCbX1BIqxreNI9IvIpkXfpb_7n3Zx%3DcdI9IvIpkm4QbZ7n3Zx%3DwViF2zfQbW4YINI94TiF2zfQxWfClW1pfa4CfafZx_4plW7R4TJr3UjFkzfBIYj%3DzZgB%2FM6QTS1Y%2FniFwQgBkX1YkX1YkX1YkX1YkX7nEUEE7fgDX82C4nEw3%2F1cxmJRc5EqXZID_3j9jZ4dlwfqI4IDdm1Dze7C7%3DB9bWDDu6Ckz5CkvTj9NVjkTm4Z3%2FBQwCEFvt4FI4s%3D%2Fr1cjvCDfW3D_BHF47IkwmJlwtIc76fDIoJn_5Bd%2FdilX4ICeI4kIGfQl_7C7tIpjTBkcvfZEIxtDY2RLYCkcVBmIcEQ8ZJc4%2FErE519fwfqIH2RjPxZcfxp7NjEIcsc8W2mIc4dE7jq_Ufk7oImAwfqIoDnz2xpIuxC3g2GwP4kXifrEmiYIQxpkW5Qfk1CbTftWXfp2X5pbTftWXfpbr5tWT5tXkiFXwxrbTHncQimIvJ%3DXKHmzUI9EQiGIw",
+				"sponsored_impression_url": "https://imp.mt48.net/static?id=7RHzfOIXjFEYsBdvIpkY4ZbXfCbafZLdfQld1Cfa4CHnj9wWIBdvIpkY7n4YIFckiGIw5FwqgCLW4pqnx%3DXNHmEuIF%2Bk5FwqgClWfpxnHF2uxmETIF4kiFzU5FwqgC8rfplXfpLZ1pDZ1pfr1C2XftIZJ%3Dzk5F%2BdJF7wxQkX",
+				"sponsored_tile_id": 74357,
+				"partner": "amp",
+				"favicon": "https://ads-img.mozilla.org/v1/images?image_data=CnAKbmh0dHBzOi8vYW1wLWFzc2V0LjQ1dHUxYzAuY29tL2Fzc2V0cy8xMDA5L2I2MmM2ZjY0ZWEzY2ExZTFjMmQzMzcwMWZkYmQzMmE0MzllMzRmNDJlZGY5MDQwYTAzNjIwYjg3MDc1NDU1MDguanBnEiCoCsoQw36V5WNmQ0vWqhmhvIgqspGFNqJ3OVrxYFABxg",
+				"faviconSize": 200,
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://temuaffiliateprogram.pxf.io/7azad5?subId1=270110838521593856&mfadid=adm",
+				"hostname": "temuaffiliateprogram.pxf",
+				"sendAttributionRequest": false,
+				"label": "Temu",
+				"show_sponsored_label": true,
+				"sponsored_position": 2,
+				"sponsored_click_url": "https://bridge.pdx1.admarketplace.net/ctp?version=1.0.0&encp=jnEYxmwVJQkX5QbUftINI%3DwqgC8nxGEkgClr4QLk4QHm4p8ZfQqnHnwqI%3DEYD%3DcYHFdZgDdSHrj4ElErCk344l_DBGN1E%3DuPCk3EfOIWHQkXfpbUftIdj%3DqzfBIdImqzfOIuxr3WGmwqspkW7nuriF2zfZDa1pxYfZ2k7RcdIG7_iF2zfQxWfClW1pfa4C8X4CqZ1pDm7ndZj92zftIYj%3D7TgFINJ94w7Rekj%3DwqgCbnI9eQiF2zftIQj9wvIpkX1BIQxnEvIpkXfp2ZfBIWJ%3DwqgClWfpxnI94WHnwqgClk4ZbnI94WHF3miF2zfC2ZfBIqxreNjF3miF2z1p8d4YIqxrevJmwqgCl_fpDnHF3ZJ%3DwqgC8rfplXfpLZ1pDkfQDrfZDr4YIZJ%3DzkJREugC8nxR3VxZkS1Y%2FM6QTS7nwvHZkufCTufCTufCTufCTufBIwJwEBCpdfBllZIwIDipNG4wqdjF4ojtDY2nN_4C3u2qXGfF4lCDjSiq3cEDcNsGIY2djCDEIXJpj7HRHrjZ72EE2aJc3fiZcnsc4GfnIa2E7i4CEUsCfkFwckipI%2F2GLm1larCwe1Jww3BlvE3pjo2GNRjkE1s9441pEDJRjrfwvp2FTa3Z3l7n4WgCbUfZHYftWW5p8_fp8TftWW5plWfpxT5tWT593vJ%3DEZxtXOHF4oInwTJczQJm_qjF4vjnDy",
+				"sponsored_impression_url": "https://imp.mt48.net/static?id=7RHzfOIXjFEYsBdvIpkY4ZbXfCbafZLdfQld1Cfa4CHnj9wWIBdvIpkY7n4YIFckiGIw5FwqgClW4pfX7ReTHF4wJFEUjtdvIpkXfpbr7ncq5G4wJ%3DEQj%3DwVJOdvIpkY4ZbXfCbafZLd4p8d4Zfd4ZxnxmXVjtdUjFdOIG8zfLyy",
+				"sponsored_tile_id": 75169,
+				"partner": "amp",
+				"favicon": "https://ads-img.mozilla.org/v1/images?image_data=CnAKbmh0dHBzOi8vYW1wLWFzc2V0LjQ1dHUxYzAuY29tL2Fzc2V0cy8xNDMxL2UxYjMxOGJkNDkzNDYyN2Q3MjZkNTFmOWM1ZDQyNTVjZWFhNjI0MWRkYmY4M2RmMDE5MGUyMjBiN2E4MWUyODUuanBnEiCF1FoJ1nRR2YvYgV1umBhTKA482BKOK56b6gVGpg0XUQ",
+				"faviconSize": 200,
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://www.adidas.es/?utm_source=admarketplace&utm_medium=SEM&utm_campaign=ES%20CPQV&utm_content=e270110838521593856&cm_mmc=AdieSEM_adMarketplace-_-ES%20CPQV-_-ES%20Privacy-_-privacy+es-_-270110838521593856&cm_mmca1=ES&cm_mmca2=Exact&ds_kid=_dstrackerid&mfadid=adm",
+				"hostname": "adidas",
+				"sendAttributionRequest": false,
+				"label": "adidas",
+				"show_sponsored_label": true,
+				"sponsored_position": 3,
+				"sponsored_click_url": "https://bridge.pdx1.admarketplace.net/ctp?version=1.0.0&encp=jnEYxmwVJQkX5QbUftINI%3DwqgCfnxGEkgClr4QLk4QHm4p8ZfQqnHnwqI%3DEYD%3DcYHFdZgDdSHrj4ElErCk344l_DBGN1E%3DuPCk3EfOIWHQkXfpbUftIdj%3DqzfBIdImqzfOIuxr3WGmwqspkW7nuriF2zfZDrfpDW4ZDX7RcdIG7_iF2zfQxWfClW1pfa4C8X4CqZ1pDm7ndZj92zftIYj%3D7TgFINJ94w7Rekj%3DwqgCbnI9eQiF2zftIQj9wvIpkX1BIQxnEvIpkm1p2X7ReTiF2zfCbW4YIqxreOiF2zfCbX4YIqxreNI9IvIpkXfpbZ7n3Zx%3DcdI9IvIpkd4QHZ7n3Zx%3DwViF2zfCq_fYINI94TiF2zfQxWfClW1pfa4CfafZx_fZHX7R4TJr3UjFkzfYIYj%3DzZgB%2FM6QTS1Y%2FniFwQgBkX1YkX1YkX1YkX1YkX7nEUEE7fgDX82C4nEw3%2F1cxkJw43sFIeJdjZfQbWBkN8Fqj%2F7C7t7C7%3DikX8Fqz13mj1Im7dIkIlCrNoBRwQjYDY3n4d3wEDBcLdFlcDxFNDjZwCHkw%3DEFjdCG75xC7nfODY2qlXEFu4BqdiIc3NEl8dIww%2FJmc_3w44HkNXCmuZJCeqfFDwfq7rEcLX4qcNBGNHElckBrwpFFcQDRxmEC3RjFNn3DNE4r4lClcmIEEXBqXk2wNCxlX%3DJC2ZiceaBclmi%3DH_ER7w3l4Y3%3Dqaxku7jnawfq7iDqIPiZEp3%3DIeFwII3EDWxdeOEEIO3dxmFpeajljN2Zwp4kqrjwNTJCNu7C7%3D1ljWEmqXEmuwEZ3EBcNXil7cimqX3%3DarIEj%3DJpwPipw1xn_kEZN13qX%3DCwDaJp42ImLkf%3D%2Fwfq8rxkd6CdIHIZbwfqHaFcjcjR74Dk3QiBDY3Qci2mjr3%3D747C7%3DJZcvxpc%3DsqE6FR711GcSEQ7NjEIcsc8W2mIc4dE7jq_Ufk7oImAwfqIoDnz2xpIuxC3g2GwP4kXifrEmiYIQxpkW5Ql_fpbTftWYfZHX5pbTftWXfpbr5tWT5tXkiFXwxrbTHncQimIvJ%3DXKHmzUI9EQiGIw",
+				"sponsored_impression_url": "https://imp.mt48.net/static?id=7RHzfOIXjFEYsBdvIpkY4ZbXfCbafZLdfQld1Cfa4CHnj9wWIBdvIpkY7n4YIFckiGIw5FwqgCHa4plnx%3DXNHmEuIF%2Bk5FwqgClWfpxnHF2uxmETIF4kiFzU5FwqgC8rfplXfpLZ1pDZ1pfr1CfmfBIZJ%3Dzk5F%2BdJF7wxQkZ",
+				"sponsored_tile_id": 74633,
+				"partner": "amp",
+				"favicon": "https://ads-img.mozilla.org/v1/images?image_data=CnAKbmh0dHBzOi8vYW1wLWFzc2V0LjQ1dHUxYzAuY29tL2Fzc2V0cy8xMDAzLzYwZTM1MzU5OGNlOTRkYjM3ZTZkZjhkMTI2M2NmOGZkZmI3N2RmOWFmZDg1MjdiYzcxM2FlMzdiN2RmNDVjYjYuanBnEiDcwbunelqnjvbMq3zz8dKfZtPHywiueb270fsArUBZTg",
+				"faviconSize": 200,
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://www.wikipedia.org/",
+				"hostname": "wikipedia",
+				"sendAttributionRequest": false,
+				"label": "Wikipedia",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/wikipedia-org@2x.png",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/wikipedia-org.ico",
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://www.youtube.com/",
+				"hostname": "youtube",
+				"sendAttributionRequest": false,
+				"label": "YouTube",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/youtube-com@2x.png",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/youtube-com.png",
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://www.reddit.com/",
+				"hostname": "reddit",
+				"sendAttributionRequest": false,
+				"label": "Reddit",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/reddit-com@2x.png",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/reddit-com.png",
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://addons.mozilla.org/",
+				"hostname": "addons.mozilla",
+				"sendAttributionRequest": false,
+				"label": "Add-ons for Firefox",
+				"typedBonus": true,
+				"screenshot": "moz-page-thumb://thumbnails/?url=https%3A%2F%2Faddons.mozilla.org%2F&revision=3170"
+			}
+		],
+		"editForm": null,
+		"showSearchShortcutsForm": false,
+		"searchShortcuts": [
+			{
+				"keyword": "@google",
+				"shortURL": "google",
+				"url": "https://google.com",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/google-com@2x.png",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/google-com.ico"
+			},
+			{
+				"keyword": "@bing",
+				"shortURL": "bing",
+				"url": "https://bing.com",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/bing-com@2x.svg",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/bing-com.ico"
+			},
+			{
+				"keyword": "@duckduckgo",
+				"shortURL": "duckduckgo",
+				"url": "https://duckduckgo.com",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/duckduckgo-com@2x.svg",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/duckduckgo-com.ico"
+			},
+			{
+				"keyword": "@ebay",
+				"shortURL": "ebay",
+				"url": "https://ebay.com",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/ebay@2x.png",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/ebay.ico"
+			},
+			{
+				"keyword": "@wikipedia",
+				"shortURL": "wikipedia",
+				"url": "https://wikipedia.org",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/wikipedia-org@2x.png",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/wikipedia-org.ico"
+			}
+		],
+		"sov": {
+			"ready": true,
+			"positions": [
+				{
+					"position": 1,
+					"assignedPartner": "amp"
+				},
+				{
+					"position": 2,
+					"assignedPartner": "amp"
+				},
+				{
+					"position": 3,
+					"assignedPartner": "amp"
+				}
+			]
+		},
+		"pref": {
+			"collapsed": false
+		}
+	},
+	"App": {
+		"initialized": true,
+		"locale": "es-ES",
+		"isForStartupCache": true,
+		"customizeMenuVisible": false,
+		"links": [
+			{
+				"isDefault": true,
+				"url": "https://www.amazon.es/?tag=admarketpl0c0-21&ref=pd_sl_048c93daed2aa79d780f71bb9694a20193a13c5c5ff5a0325b99f794&mfadid=adm",
+				"hostname": "amazon",
+				"sendAttributionRequest": false,
+				"label": "Amazon",
+				"show_sponsored_label": true,
+				"sponsored_position": 1,
+				"sponsored_click_url": "https://bridge.pdx1.admarketplace.net/ctp?version=1.0.0&encp=jnEYxmwVJQkX5QbUftINI%3DwqgClnxGEkgClr4QLk4QHm4p8ZfQqnHnwqI%3DEYD%3DcYHFdZgF49DnIQfRNnCD334cwPirvi3kITFq36icwDHZEi3%3DfkCDjIfkdGBnwgEcqdCqjcsDdl3CE4fqEaCC74fEwPEndiiwI%2FCD34sD_GBCEgEdqZCd337ReOgClWftaW7REkiCkX7RERiCkY7ndZj9eKiF3agCbnirjvIpkZ4CxXfCLY4ZfnxGEwxRwvIpkY4ZbXfCbafZLdfQld1Cfa4CHnJG4kjpkW7R7kHnWzIncTxmDnx93kiF2zftIqx%3D4vIpkW7ncWfZd13clXCw3cjldCf9wfEclWCw3EslXCfpefE%3DjkCEfWslXCfFIHsnTXCRv7sl_PCGjHjYIQj9wvIpkX1BIQxnEvIpkafp2_7ReTiF2zfCbW4YIqxreOiF2zfCbX1BIqxreNI9IvIpkXfpb_7n3Zx%3DcdI9IvIpkm4QbZ7n3Zx%3DwViF2zfQbW4YINI94TiF2zfQxWfClW1pfa4CfafZx_4plW7R4TJr3UjFkzfBIYj%3DzZgB%2FM6QTS1Y%2FniFwQgBkX1YkX1YkX1YkX1YkX7nEUEE7fgDX82C4nEw3%2F1cxmJRc5EqXZID_3j9jZ4dlwfqI4IDdm1Dze7C7%3DB9bWDDu6Ckz5CkvTj9NVjkTm4Z3%2FBQwCEFvt4FI4s%3D%2Fr1cjvCDfW3D_BHF47IkwmJlwtIc76fDIoJn_5Bd%2FdilX4ICeI4kIGfQl_7C7tIpjTBkcvfZEIxtDY2RLYCkcVBmIcEQ8ZJc4%2FErE519fwfqIH2RjPxZcfxp7NjEIcsc8W2mIc4dE7jq_Ufk7oImAwfqIoDnz2xpIuxC3g2GwP4kXifrEmiYIQxpkW5Qfk1CbTftWXfp2X5pbTftWXfpbr5tWT5tXkiFXwxrbTHncQimIvJ%3DXKHmzUI9EQiGIw",
+				"sponsored_impression_url": "https://imp.mt48.net/static?id=7RHzfOIXjFEYsBdvIpkY4ZbXfCbafZLdfQld1Cfa4CHnj9wWIBdvIpkY7n4YIFckiGIw5FwqgCLW4pqnx%3DXNHmEuIF%2Bk5FwqgClWfpxnHF2uxmETIF4kiFzU5FwqgC8rfplXfpLZ1pDZ1pfr1C2XftIZJ%3Dzk5F%2BdJF7wxQkX",
+				"sponsored_tile_id": 74357,
+				"partner": "amp",
+				"favicon": "https://ads-img.mozilla.org/v1/images?image_data=CnAKbmh0dHBzOi8vYW1wLWFzc2V0LjQ1dHUxYzAuY29tL2Fzc2V0cy8xMDA5L2I2MmM2ZjY0ZWEzY2ExZTFjMmQzMzcwMWZkYmQzMmE0MzllMzRmNDJlZGY5MDQwYTAzNjIwYjg3MDc1NDU1MDguanBnEiCoCsoQw36V5WNmQ0vWqhmhvIgqspGFNqJ3OVrxYFABxg",
+				"faviconSize": 200,
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://temuaffiliateprogram.pxf.io/7azad5?subId1=270110838521593856&mfadid=adm",
+				"hostname": "temuaffiliateprogram.pxf",
+				"sendAttributionRequest": false,
+				"label": "Temu",
+				"show_sponsored_label": true,
+				"sponsored_position": 2,
+				"sponsored_click_url": "https://bridge.pdx1.admarketplace.net/ctp?version=1.0.0&encp=jnEYxmwVJQkX5QbUftINI%3DwqgC8nxGEkgClr4QLk4QHm4p8ZfQqnHnwqI%3DEYD%3DcYHFdZgDdSHrj4ElErCk344l_DBGN1E%3DuPCk3EfOIWHQkXfpbUftIdj%3DqzfBIdImqzfOIuxr3WGmwqspkW7nuriF2zfZDa1pxYfZ2k7RcdIG7_iF2zfQxWfClW1pfa4C8X4CqZ1pDm7ndZj92zftIYj%3D7TgFINJ94w7Rekj%3DwqgCbnI9eQiF2zftIQj9wvIpkX1BIQxnEvIpkXfp2ZfBIWJ%3DwqgClWfpxnI94WHnwqgClk4ZbnI94WHF3miF2zfC2ZfBIqxreNjF3miF2z1p8d4YIqxrevJmwqgCl_fpDnHF3ZJ%3DwqgC8rfplXfpLZ1pDkfQDrfZDr4YIZJ%3DzkJREugC8nxR3VxZkS1Y%2FM6QTS7nwvHZkufCTufCTufCTufCTufBIwJwEBCpdfBllZIwIDipNG4wqdjF4ojtDY2nN_4C3u2qXGfF4lCDjSiq3cEDcNsGIY2djCDEIXJpj7HRHrjZ72EE2aJc3fiZcnsc4GfnIa2E7i4CEUsCfkFwckipI%2F2GLm1larCwe1Jww3BlvE3pjo2GNRjkE1s9441pEDJRjrfwvp2FTa3Z3l7n4WgCbUfZHYftWW5p8_fp8TftWW5plWfpxT5tWT593vJ%3DEZxtXOHF4oInwTJczQJm_qjF4vjnDy",
+				"sponsored_impression_url": "https://imp.mt48.net/static?id=7RHzfOIXjFEYsBdvIpkY4ZbXfCbafZLdfQld1Cfa4CHnj9wWIBdvIpkY7n4YIFckiGIw5FwqgClW4pfX7ReTHF4wJFEUjtdvIpkXfpbr7ncq5G4wJ%3DEQj%3DwVJOdvIpkY4ZbXfCbafZLd4p8d4Zfd4ZxnxmXVjtdUjFdOIG8zfLyy",
+				"sponsored_tile_id": 75169,
+				"partner": "amp",
+				"favicon": "https://ads-img.mozilla.org/v1/images?image_data=CnAKbmh0dHBzOi8vYW1wLWFzc2V0LjQ1dHUxYzAuY29tL2Fzc2V0cy8xNDMxL2UxYjMxOGJkNDkzNDYyN2Q3MjZkNTFmOWM1ZDQyNTVjZWFhNjI0MWRkYmY4M2RmMDE5MGUyMjBiN2E4MWUyODUuanBnEiCF1FoJ1nRR2YvYgV1umBhTKA482BKOK56b6gVGpg0XUQ",
+				"faviconSize": 200,
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://www.adidas.es/?utm_source=admarketplace&utm_medium=SEM&utm_campaign=ES%20CPQV&utm_content=e270110838521593856&cm_mmc=AdieSEM_adMarketplace-_-ES%20CPQV-_-ES%20Privacy-_-privacy+es-_-270110838521593856&cm_mmca1=ES&cm_mmca2=Exact&ds_kid=_dstrackerid&mfadid=adm",
+				"hostname": "adidas",
+				"sendAttributionRequest": false,
+				"label": "adidas",
+				"show_sponsored_label": true,
+				"sponsored_position": 3,
+				"sponsored_click_url": "https://bridge.pdx1.admarketplace.net/ctp?version=1.0.0&encp=jnEYxmwVJQkX5QbUftINI%3DwqgCfnxGEkgClr4QLk4QHm4p8ZfQqnHnwqI%3DEYD%3DcYHFdZgDdSHrj4ElErCk344l_DBGN1E%3DuPCk3EfOIWHQkXfpbUftIdj%3DqzfBIdImqzfOIuxr3WGmwqspkW7nuriF2zfZDrfpDW4ZDX7RcdIG7_iF2zfQxWfClW1pfa4C8X4CqZ1pDm7ndZj92zftIYj%3D7TgFINJ94w7Rekj%3DwqgCbnI9eQiF2zftIQj9wvIpkX1BIQxnEvIpkm1p2X7ReTiF2zfCbW4YIqxreOiF2zfCbX4YIqxreNI9IvIpkXfpbZ7n3Zx%3DcdI9IvIpkd4QHZ7n3Zx%3DwViF2zfCq_fYINI94TiF2zfQxWfClW1pfa4CfafZx_fZHX7R4TJr3UjFkzfYIYj%3DzZgB%2FM6QTS1Y%2FniFwQgBkX1YkX1YkX1YkX1YkX7nEUEE7fgDX82C4nEw3%2F1cxkJw43sFIeJdjZfQbWBkN8Fqj%2F7C7t7C7%3DikX8Fqz13mj1Im7dIkIlCrNoBRwQjYDY3n4d3wEDBcLdFlcDxFNDjZwCHkw%3DEFjdCG75xC7nfODY2qlXEFu4BqdiIc3NEl8dIww%2FJmc_3w44HkNXCmuZJCeqfFDwfq7rEcLX4qcNBGNHElckBrwpFFcQDRxmEC3RjFNn3DNE4r4lClcmIEEXBqXk2wNCxlX%3DJC2ZiceaBclmi%3DH_ER7w3l4Y3%3Dqaxku7jnawfq7iDqIPiZEp3%3DIeFwII3EDWxdeOEEIO3dxmFpeajljN2Zwp4kqrjwNTJCNu7C7%3D1ljWEmqXEmuwEZ3EBcNXil7cimqX3%3DarIEj%3DJpwPipw1xn_kEZN13qX%3DCwDaJp42ImLkf%3D%2Fwfq8rxkd6CdIHIZbwfqHaFcjcjR74Dk3QiBDY3Qci2mjr3%3D747C7%3DJZcvxpc%3DsqE6FR711GcSEQ7NjEIcsc8W2mIc4dE7jq_Ufk7oImAwfqIoDnz2xpIuxC3g2GwP4kXifrEmiYIQxpkW5Ql_fpbTftWYfZHX5pbTftWXfpbr5tWT5tXkiFXwxrbTHncQimIvJ%3DXKHmzUI9EQiGIw",
+				"sponsored_impression_url": "https://imp.mt48.net/static?id=7RHzfOIXjFEYsBdvIpkY4ZbXfCbafZLdfQld1Cfa4CHnj9wWIBdvIpkY7n4YIFckiGIw5FwqgCHa4plnx%3DXNHmEuIF%2Bk5FwqgClWfpxnHF2uxmETIF4kiFzU5FwqgC8rfplXfpLZ1pDZ1pfr1CfmfBIZJ%3Dzk5F%2BdJF7wxQkZ",
+				"sponsored_tile_id": 74633,
+				"partner": "amp",
+				"favicon": "https://ads-img.mozilla.org/v1/images?image_data=CnAKbmh0dHBzOi8vYW1wLWFzc2V0LjQ1dHUxYzAuY29tL2Fzc2V0cy8xMDAzLzYwZTM1MzU5OGNlOTRkYjM3ZTZkZjhkMTI2M2NmOGZkZmI3N2RmOWFmZDg1MjdiYzcxM2FlMzdiN2RmNDVjYjYuanBnEiDcwbunelqnjvbMq3zz8dKfZtPHywiueb270fsArUBZTg",
+				"faviconSize": 200,
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://www.wikipedia.org/",
+				"hostname": "wikipedia",
+				"sendAttributionRequest": false,
+				"label": "Wikipedia",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/wikipedia-org@2x.png",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/wikipedia-org.ico",
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://www.youtube.com/",
+				"hostname": "youtube",
+				"sendAttributionRequest": false,
+				"label": "YouTube",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/youtube-com@2x.png",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/youtube-com.png",
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://www.reddit.com/",
+				"hostname": "reddit",
+				"sendAttributionRequest": false,
+				"label": "Reddit",
+				"tippyTopIcon": "chrome://activity-stream/content/data/content/tippytop/images/reddit-com@2x.png",
+				"smallFavicon": "chrome://activity-stream/content/data/content/tippytop/favicons/reddit-com.png",
+				"typedBonus": true
+			},
+			{
+				"isDefault": true,
+				"url": "https://addons.mozilla.org/",
+				"hostname": "addons.mozilla",
+				"sendAttributionRequest": false,
+				"label": "Add-ons for Firefox",
+				"typedBonus": true,
+				"screenshot": "moz-page-thumb://thumbnails/?url=https%3A%2F%2Faddons.mozilla.org%2F&revision=3170"
+			}
+		],
+		"pref": {
+			"collapsed": false
+		}
+	},
+	"ASRouter": {
+		"initialized": false
+	},
+	"Prefs": {
+		"initialized": true,
+		"values": {
+			"default.sites": "https://www.youtube.com/,https://www.facebook.com/,https://www.wikipedia.org/,https://www.reddit.com/,https://www.amazon.com/,https://twitter.com/",
+			"feeds.section.topstories.options": "{\"api_key_pref\":\"extensions.pocket.oAuthConsumerKey\",\"hidden\":false,\"provider_icon\":\"chrome://global/skin/icons/pocket.svg\",\"provider_name\":\"Pocket\",\"read_more_endpoint\":\"https://getpocket.com/explore/trending?src=fx_new_tab\",\"stories_endpoint\":\"https://getpocket.cdn.mozilla.net/v3/firefox/global-recs?version=3&consumer_key=$apiKey&locale_lang=es-ES&feed_variant=default_spocs_on\",\"stories_referrer\":\"https://getpocket.com/recommendations\",\"topics_endpoint\":\"https://getpocket.cdn.mozilla.net/v3/firefox/trending-topics?version=2&consumer_key=$apiKey&locale_lang=es-ES\",\"show_spocs\":true}",
+			"feeds.topsites": true,
+			"hideTopSitesTitle": false,
+			"showSponsored": true,
+			"system.showSponsored": true,
+			"showSponsoredTopSites": true,
+			"system.showWeather": false,
+			"showWeather": true,
+			"weather.query": "",
+			"weather.locationSearchEnabled": false,
+			"weather.temperatureUnits": "c",
+			"weather.display": "simple",
+			"pocketCta": "{\"cta_button\":\"\",\"cta_text\":\"\",\"cta_url\":\"\",\"use_cta\":false}",
+			"showSearch": true,
+			"topSitesRows": 1,
+			"telemetry": true,
+			"telemetry.ut.events": false,
+			"telemetry.structuredIngestion.endpoint": "https://incoming.telemetry.mozilla.org/submit",
+			"section.highlights.includeVisited": true,
+			"section.highlights.includeBookmarks": true,
+			"section.highlights.includePocket": true,
+			"section.highlights.includeDownloads": true,
+			"section.highlights.rows": 1,
+			"section.topstories.rows": 1,
+			"sectionOrder": "topsites,topstories,highlights",
+			"newtabWallpapers.enabled": false,
+			"newtabWallpapers.v2.enabled": false,
+			"newtabWallpapers.highlightEnabled": false,
+			"newtabWallpapers.highlightDismissed": false,
+			"newtabWallpapers.highlightSeenCounter": 0,
+			"newtabWallpapers.highlightHeaderText": "",
+			"newtabWallpapers.highlightContentText": "",
+			"newtabWallpapers.highlightCtaText": "",
+			"newtabWallpapers.wallpaper-light": "",
+			"newtabWallpapers.wallpaper-dark": "",
+			"newtabWallpapers.wallpaper": "",
+			"improvesearch.noDefaultSearchTile": true,
+			"improvesearch.topSiteSearchShortcuts.searchEngines": "google",
+			"improvesearch.topSiteSearchShortcuts.havePinned": "",
+			"asrouter.devtoolsEnabled": false,
+			"asrouter.providers.onboarding": "{\"id\":\"onboarding\",\"type\":\"local\",\"localProvider\":\"OnboardingMessageProvider\",\"enabled\":true,\"exclude\":[]}",
+			"discoverystream.flight.blocks": "{}",
+			"discoverystream.config": "{\"api_key_pref\":\"extensions.pocket.oAuthConsumerKey\",\"collapsible\":true,\"enabled\":true}",
+			"discoverystream.endpoints": "https://getpocket.cdn.mozilla.net/,https://firefox-api-proxy.cdn.mozilla.net/,https://spocs.getpocket.com/",
+			"discoverystream.isCollectionDismissible": true,
+			"discoverystream.onboardingExperience.dismissed": false,
+			"discoverystream.region-basic-layout": false,
+			"discoverystream.spoc.impressions": "{}",
+			"discoverystream.endpointSpocsClear": "https://spocs.getpocket.com/user",
+			"discoverystream.rec.impressions": "{\"4420528414000751\":1768467129634,\"5692847932048620\":1768467129636,\"3735515544185569\":1768467129637}",
+			"showRecentSaves": true,
+			"feeds.aboutpreferences": true,
+			"feeds.newtabinit": true,
+			"feeds.places": true,
+			"feeds.prefs": true,
+			"feeds.sections": true,
+			"feeds.section.highlights": false,
+			"feeds.system.topstories": true,
+			"feeds.systemtick": true,
+			"feeds.telemetry": true,
+			"feeds.favicon": true,
+			"feeds.system.topsites": true,
+			"feeds.recommendationprovider": true,
+			"feeds.discoverystreamfeed": true,
+			"feeds.wallpaperfeed": true,
+			"feeds.weatherfeed": true,
+			"isPrivateBrowsingEnabled": true,
+			"platform": "linux",
+			"region": "ES",
+			"fxa_endpoint": "https://accounts.firefox.com/",
+			"appUpdateChannel": "esr",
+			"improvesearch.topSiteSearchShortcuts": true,
+			"mayHaveSponsoredTopSites": true,
+			"improvesearch.handoffToAwesomebar": true,
+			"featureConfig": {
+				"customizationMenuEnabled": null,
+				"topSitesContileEnabled": true
+			},
+			"pocketConfig": {
+				"spocPositions": "1,5,7,11,18,20",
+				"spocTopsitesPositions": "2",
+				"contileTopsitesPositions": "0,1,2",
+				"spocAdTypes": "",
+				"spocZoneIds": "",
+				"spocTopsitesAdTypes": "",
+				"spocTopsitesZoneIds": "",
+				"spocTopsitesPlacementEnabled": true,
+				"spocSiteId": "",
+				"widgetPositions": "",
+				"hybridLayout": false,
+				"hideCardBackground": false,
+				"fourCardLayout": false,
+				"newFooterSection": false,
+				"saveToPocketCard": true,
+				"saveToPocketCardRegions": "",
+				"hideDescriptions": false,
+				"hideDescriptionsRegions": "",
+				"compactGrid": false,
+				"compactImages": false,
+				"imageGradient": false,
+				"titleLines": 3,
+				"descLines": 3,
+				"onboardingExperience": false,
+				"essentialReadsHeader": false,
+				"editorsPicksHeader": false,
+				"recentSavesEnabled": false,
+				"readTime": true,
+				"newSponsoredLabel": false,
+				"sendToPocket": true,
+				"recsPersonalized": false,
+				"spocsPersonalized": true,
+				"spocsCacheTimeout": null,
+				"ctaButtonSponsors": "",
+				"ctaButtonVariant": "",
+				"spocMessageVariant": "",
+				"regionStoriesConfig": "US,DE,CA,GB,IE,CH,AT,BE,IN,FR,IT,ES",
+				"regionBffConfig": "US,DE,CA,GB,IE,CH,AT,BE,IN,FR,IT,ES",
+				"regionStoriesBlock": "",
+				"localeListConfig": "",
+				"regionSpocsConfig": "US,CA,DE,GB,FR,IT,ES",
+				"regionWeatherConfig": "",
+				"topSitesContileSovEnabled": true,
+				"pocketFeedParameters": ""
+			},
+			"logowordmark.alwaysVisible": true,
+			"feeds.section.topstories": true,
+			"discoverystream.enabled": true,
+			"discoverystream.sponsored-collections.enabled": false,
+			"discoverystream.hardcoded-basic-layout": false,
+			"discoverystream.personalization.enabled": true,
+			"discoverystream.personalization.override": false,
+			"discoverystream.personalization.modelKeys": "nb_model_arts_and_entertainment, nb_model_autos_and_vehicles, nb_model_beauty_and_fitness, nb_model_blogging_resources_and_services, nb_model_books_and_literature, nb_model_business_and_industrial, nb_model_computers_and_electronics, nb_model_finance, nb_model_food_and_drink, nb_model_games, nb_model_health, nb_model_hobbies_and_leisure, nb_model_home_and_garden, nb_model_internet_and_telecom, nb_model_jobs_and_education, nb_model_law_and_government, nb_model_online_communities, nb_model_people_and_society, nb_model_pets_and_animals, nb_model_real_estate, nb_model_reference, nb_model_science, nb_model_shopping, nb_model_sports, nb_model_travel",
+			"discoverystream.spocs-endpoint": "",
+			"discoverystream.spocs-endpoint-query": "",
+			"newNewtabExperience.colors": "#0090ED,#FF4F5F,#2AC3A2,#FF7139,#A172FF,#FFA437,#FF2A8A"
+		}
+	},
+	"Dialog": {
+		"visible": false,
+		"data": {}
+	},
+	"Sections": [
+		{
+			"title": {
+				"id": "newtab-section-header-stories"
+			},
+			"rows": [],
+			"enabled": true,
+			"id": "topstories",
+			"pref": {
+				"titleString": {
+					"id": "home-prefs-recommended-by-header-generic"
+				},
+				"descString": {
+					"id": "home-prefs-recommended-by-description-generic"
+				},
+				"nestedPrefs": [
+					{
+						"name": "showSponsored",
+						"titleString": "home-prefs-recommended-by-option-sponsored-stories",
+						"icon": "icon-info",
+						"eventSource": "POCKET_SPOCS"
+					}
+				],
+				"learnMore": {
+					"link": {
+						"href": "https://getpocket.com/firefox/new_tab_learn_more",
+						"id": "home-prefs-recommended-by-learn-more"
+					}
+				},
+				"collapsed": false,
+				"feed": "feeds.section.topstories"
+			},
+			"shouldHidePref": false,
+			"eventSource": "TOP_STORIES",
+			"icon": "chrome://global/skin/icons/pocket.svg",
+			"learnMore": {
+				"link": {
+					"href": "https://getpocket.com/firefox/new_tab_learn_more",
+					"message": {
+						"id": "newtab-pocket-learn-more"
+					}
+				}
+			},
+			"compactCards": false,
+			"rowsPref": "section.topstories.rows",
+			"maxRows": 4,
+			"availableLinkMenuOptions": [
+				"CheckBookmarkOrArchive",
+				"CheckSavedToPocket",
+				"Separator",
+				"OpenInNewWindow",
+				"OpenInPrivateWindow",
+				"Separator",
+				"BlockUrl"
+			],
+			"emptyState": {
+				"message": {
+					"id": "newtab-empty-section-topstories-generic"
+				},
+				"icon": "check"
+			},
+			"shouldSendImpressionStats": true,
+			"dedupeFrom": [
+				"highlights"
+			],
+			"options": {
+				"api_key_pref": "extensions.pocket.oAuthConsumerKey",
+				"hidden": false,
+				"provider_icon": "chrome://global/skin/icons/pocket.svg",
+				"provider_name": "Pocket",
+				"read_more_endpoint": "https://getpocket.com/explore/trending?src=fx_new_tab",
+				"stories_endpoint": "https://getpocket.cdn.mozilla.net/v3/firefox/global-recs?version=3&consumer_key=$apiKey&locale_lang=es-ES&feed_variant=default_spocs_on",
+				"stories_referrer": "https://getpocket.com/recommendations",
+				"topics_endpoint": "https://getpocket.cdn.mozilla.net/v3/firefox/trending-topics?version=2&consumer_key=$apiKey&locale_lang=es-ES",
+				"show_spocs": true
+			},
+			"contextMenuOptions": [
+				"CheckBookmarkOrArchive",
+				"CheckSavedToPocket",
+				"Separator",
+				"OpenInNewWindow",
+				"OpenInPrivateWindow",
+				"Separator",
+				"BlockUrl"
+			],
+			"initialized": false,
+			"dedupeConfigurations": [
+				{
+					"id": "topstories",
+					"dedupeFrom": [
+						"highlights"
+					]
+				}
+			]
+		},
+		{
+			"title": {
+				"id": "newtab-section-header-recent-activity"
+			},
+			"rows": [],
+			"enabled": false,
+			"id": "highlights",
+			"pref": {
+				"titleString": {
+					"id": "home-prefs-recent-activity-header"
+				},
+				"descString": {
+					"id": "home-prefs-recent-activity-description"
+				},
+				"nestedPrefs": [
+					{
+						"name": "section.highlights.includeVisited",
+						"titleString": "home-prefs-highlights-option-visited-pages"
+					},
+					{
+						"name": "section.highlights.includeBookmarks",
+						"titleString": "home-prefs-highlights-options-bookmarks"
+					},
+					{
+						"name": "section.highlights.includeDownloads",
+						"titleString": "home-prefs-highlights-option-most-recent-download"
+					},
+					{
+						"name": "section.highlights.includePocket",
+						"titleString": "home-prefs-highlights-option-saved-to-pocket",
+						"hidden": false
+					}
+				],
+				"collapsed": false,
+				"feed": "feeds.section.highlights"
+			},
+			"shouldHidePref": false,
+			"eventSource": "HIGHLIGHTS",
+			"icon": "chrome://global/skin/icons/highlights.svg",
+			"compactCards": true,
+			"rowsPref": "section.highlights.rows",
+			"maxRows": 4,
+			"emptyState": {
+				"message": {
+					"id": "newtab-empty-section-highlights"
+				},
+				"icon": "chrome://global/skin/icons/highlights.svg"
+			},
+			"shouldSendImpressionStats": false,
+			"options": {},
+			"initialized": false
+		}
+	],
+	"Pocket": {
+		"isUserLoggedIn": null,
+		"pocketCta": {},
+		"waitingForSpoc": true
+	},
+	"Personalization": {
+		"lastUpdated": 1768468834658,
+		"initialized": true
+	},
+	"DiscoveryStream": {
+		"config": {
+			"api_key_pref": "extensions.pocket.oAuthConsumerKey",
+			"collapsible": true,
+			"enabled": true
+		},
+		"layout": [
+			{
+				"width": 12,
+				"components": [
+					{
+						"type": "TopSites",
+						"header": {
+							"title": {
+								"id": "newtab-section-header-topsites"
+							}
+						},
+						"placement": {
+							"name": "sponsored-topsites",
+							"ad_types": [
+								3120
+							],
+							"zone_ids": [
+								280143
+							]
+						},
+						"spocs": {
+							"probability": 1,
+							"prefs": [
+								"showSponsoredTopSites"
+							],
+							"positions": [
+								{
+									"index": 2
+								}
+							]
+						},
+						"properties": {}
+					},
+					{
+						"type": "Message",
+						"essentialReadsHeader": false,
+						"editorsPicksHeader": false,
+						"header": {
+							"title": {
+								"id": "newtab-section-header-stories"
+							},
+							"subtitle": "",
+							"link_text": {
+								"id": "newtab-pocket-learn-more"
+							},
+							"link_url": "https://getpocket.com/firefox/new_tab_learn_more",
+							"icon": "chrome://global/skin/icons/pocket.svg"
+						},
+						"properties": {
+							"spocMessageVariant": ""
+						},
+						"styles": {
+							".ds-message": "margin-bottom: -20px"
+						}
+					},
+					{
+						"type": "CardGrid",
+						"properties": {
+							"items": 21,
+							"hybridLayout": false,
+							"hideCardBackground": false,
+							"fourCardLayout": false,
+							"compactGrid": false,
+							"essentialReadsHeader": false,
+							"editorsPicksHeader": false,
+							"onboardingExperience": false,
+							"ctaButtonSponsors": [],
+							"ctaButtonVariant": "",
+							"spocMessageVariant": ""
+						},
+						"widgets": {
+							"positions": [],
+							"data": []
+						},
+						"cta_variant": "link",
+						"header": {
+							"title": ""
+						},
+						"placement": {
+							"name": "spocs",
+							"ad_types": [
+								3617
+							],
+							"zone_ids": [
+								217758,
+								217995
+							]
+						},
+						"feed": {
+							"embed_reference": null,
+							"url": "https://firefox-api-proxy.cdn.mozilla.net/desktop/v1/recommendations?locale=$locale&region=$region&count=30"
+						},
+						"spocs": {
+							"probability": 1,
+							"positions": [
+								{
+									"index": 1
+								},
+								{
+									"index": 5
+								},
+								{
+									"index": 7
+								},
+								{
+									"index": 11
+								},
+								{
+									"index": 18
+								},
+								{
+									"index": 20
+								}
+							]
+						}
+					},
+					{
+						"type": "Navigation",
+						"newFooterSection": false,
+						"properties": {
+							"alignment": "left-align",
+							"links": [
+								{
+									"name": "Self improvement",
+									"url": "https://getpocket.com/explore/self-improvement?utm_source=pocket-newtab"
+								},
+								{
+									"name": "Food",
+									"url": "https://getpocket.com/explore/food?utm_source=pocket-newtab"
+								},
+								{
+									"name": "Entertainment",
+									"url": "https://getpocket.com/explore/entertainment?utm_source=pocket-newtab"
+								},
+								{
+									"name": "Health & fitness",
+									"url": "https://getpocket.com/explore/health?utm_source=pocket-newtab"
+								},
+								{
+									"name": "Science",
+									"url": "https://getpocket.com/explore/science?utm_source=pocket-newtab"
+								},
+								{
+									"name": "More recommendations ›",
+									"url": "https://getpocket.com/explore?utm_source=pocket-newtab"
+								}
+							],
+							"extraLinks": [
+								{
+									"name": "Career",
+									"url": "https://getpocket.com/explore/career?utm_source=pocket-newtab"
+								},
+								{
+									"name": "Technology",
+									"url": "https://getpocket.com/explore/technology?utm_source=pocket-newtab"
+								}
+							],
+							"privacyNoticeURL": {
+								"url": "https://www.mozilla.org/privacy/firefox/#recommend-relevant-content",
+								"title": {
+									"id": "newtab-section-menu-privacy-notice"
+								}
+							}
+						},
+						"header": {
+							"title": {
+								"id": "newtab-pocket-read-more"
+							}
+						},
+						"styles": {
+							".ds-navigation": "margin-top: -10px;"
+						}
+					}
+				]
+			}
+		],
+		"isPrivacyInfoModalVisible": false,
+		"isCollectionDismissible": true,
+		"feeds": {
+			"data": {
+				"https://firefox-api-proxy.cdn.mozilla.net/desktop/v1/recommendations?locale=$locale&region=$region&count=30": {
+					"lastUpdated": 1768468931495,
+					"personalized": true,
+					"data": {
+						"settings": {},
+						"recommendations": [
+							{
+								"id": 4420528414000751,
+								"url": "https://www.20minutos.es/deportes/futbol/albacete-real-madrid-copa-rey-directo-debut-arbeloa-ultima-hora-goles-resultado-los-octavos-final_6921280_6.html?utm_source=firefox-newtab-es-es",
+								"title": "Batacazo del Madrid en el debut de Arbeloa: eliminado de la Copa del Rey por el Albacete con un gol en el último segundo",
+								"excerpt": "El conjunto blanco dejó una pobre imagen en el Carlos Belmonte, donde nunca llegó a ir por delante en el marcador, y se despide del torneo del KO en octavos de final.",
+								"publisher": "20minutos",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/fe7f28b1-0ac4-4378-a60a-1b8b17c7c66e.jpeg",
+								"recommendation_id": "a42a40cd-b03e-494f-8b0c-7e94f3a6e638",
+								"score": 1
+							},
+							{
+								"id": 5692847932048620,
+								"url": "https://www.trendencias.com/silver/caroline-idiens-experta-fitness-te-duelen-rodillas-cuando-haces-sentadillas-munecas-cuando-haces-planchas-flexiones-no-hagas-porque-hay-alternativas?utm_source=firefox-newtab-es-es",
+								"title": "Caroline Idiens, experta en fitness: \"Si te duelen las rodillas cuando haces sentadillas, o las muñecas cuando haces planchas o flexiones, no las hagas porque hay alternativas\"",
+								"excerpt": "Es más habitual de lo que pensamos que muchas personas que comienzan a hacer ejercicio, sobre todo a mediana edad, normalicen las molestias físicas en el...",
+								"publisher": "Trendencias",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/b0a10c06-fa85-4683-8f63-5e9df5a61f70.jpeg",
+								"recommendation_id": "acfcf126-4392-4a7e-a332-d348e9002d51",
+								"score": 1
+							},
+							{
+								"id": 3735515544185569,
+								"url": "https://www.mundodeportivo.com/pulso/20260114/1002553273/carlos-gonzalez-pediatra-hay-obsesion-ninos-aprender-compartir-nuestra-sociedad-nadie-comparte-dct.html?utm_source=firefox-newtab-es-es",
+								"title": "Carlos González, pediatra: \"Hay como una especie de obsesión de que los niños tienen que aprender a compartir, cuando en nuestra sociedad casi nadie comparte nada\"",
+								"excerpt": "La crianza de un hijo no es nada fácil, pero todavía se complica más con la llegada de otro bebé. El pediatra Carlos González, conocido en redes sociales como",
+								"publisher": "Mundo Deportivo",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/9f79befd-3f1b-47af-ab6c-8f4d2a4fb7a0.jpeg",
+								"recommendation_id": "8cf6787d-5dff-404e-b7c5-f5b6c948c39f",
+								"score": 1
+							},
+							{
+								"id": 3248303834984813,
+								"url": "https://www.revistagq.com/articulo/las-temporadas-de-stranger-things-ordenadas-de-peor-a-mejor-definitivamente?utm_source=firefox-newtab-es-es",
+								"title": "Las temporadas de Stranger Things ordenadas de peor a mejor definitivamente",
+								"excerpt": "Sí, la peor es la que estás pensando en estos momentos…",
+								"publisher": "GQ",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/f4ca37e0-7c97-4c91-b7eb-e4a5c53a4f24.jpeg",
+								"recommendation_id": "fa28704b-509a-4c1d-9449-87ffde875cc9",
+								"score": 1
+							},
+							{
+								"id": 8890446669151202,
+								"url": "https://es.euronews.com/2026/01/14/espana-pide-ciudadanos-salir-iran-eeuu-evacua-tropas-qatar?utm_source=firefox-newtab-es-es",
+								"title": "España pide a sus ciudadanos salir de Irán mientras EE.UU. evacúa tropas de Qatar",
+								"excerpt": "El Gobierno español recomienda a sus ciudadanos abandonar Irán ante el deterioro de la seguridad, mientras Estados Unidos evacúa tropas de sus bases en Qatar por el riesgo de una escalada militar.",
+								"publisher": "Euronews Español",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/fa99c3c8-ad67-419e-a5e5-486bf64827c1.jpeg",
+								"recommendation_id": "f81c2414-751f-4caa-a031-0ad0f6cf8c36",
+								"score": 1
+							},
+							{
+								"id": 7558511752706971,
+								"url": "https://www.bbc.com/mundo/articles/c87r3n552rno?utm_source=firefox-newtab-es-es",
+								"title": "Qué países de América Latina están en la lista de 75 a los que EE.UU. congela la tramitación de visas de inmigrantes",
+								"excerpt": "Un portavoz del Departamento de Estado dijo que la suspensión comenzará el 21 de enero y que la medida busca que se nieguen visas a personas que puedan depender de recursos públicos en algún punto.",
+								"publisher": "BBC",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/9b24620b-93b4-4e88-b0fa-5ad9f07deef0.jpeg",
+								"recommendation_id": "5fd8a6e3-424e-4aee-848c-b2d30f57f091",
+								"score": 1
+							},
+							{
+								"id": 5514496131772839,
+								"url": "https://www.mundodeportivo.com/economia-hogar/20260111/1002599294/tostadora-microondas-electrodomestico-nunca-debes-dejar-enchufado-tormenta-electrica-smd.html?utm_source=firefox-newtab-es-es",
+								"title": "El electrodoméstico que nunca debes dejar enchufado durante una tormenta",
+								"excerpt": "Durante una tormenta eléctrica, los electrodomésticos enchufados quedan expuestos a una serie de riesgos que no siempre vemos, pero que pueden causar daños muy",
+								"publisher": "Mundo Deportivo",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/748b8629-6b2b-4ddf-b138-8ec22648c815.jpeg",
+								"recommendation_id": "057d0b0a-cdf8-46c2-9c93-ec55a4c2b055",
+								"score": 1
+							},
+							{
+								"id": 6666391374704242,
+								"url": "https://www.revistagq.com/articulo/oriol-rosell-entrevista-matar-al-papito?utm_source=firefox-newtab-es-es",
+								"title": "¿No te gusta el reguetón? Oriol Rosell sabe por qué (y te lo cuenta)",
+								"excerpt": "Recurriendo a la ayuda de figuras como Freud y Bad Bunny, Oriol Rosell te explica de una vez por todas por qué el reguetón no es lo tuyo, mientras que a tus hijos o tus hermanos pequeños les fascina.",
+								"publisher": "GQ",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/711cd7a9-e002-4761-b4d4-1803bf9f9efb.jpeg",
+								"recommendation_id": "1a0ea9fd-2bd2-43e4-a1d4-76f0fa8323de",
+								"score": 1
+							},
+							{
+								"id": 2839232465829836,
+								"url": "https://www.directoalpaladar.com/viajes/paparajotes-tortas-dulce-tipico-murcia-tradicional-simple-como-desconocido-resto-espana?utm_source=firefox-newtab-es-es",
+								"title": "Ni paparajotes, ni tortas: el dulce típico de Murcia más tradicional es tan simple como desconocido en el resto de España",
+								"excerpt": "Cremoso y crujiente a la vez, irresistible en su formato habitual de dimensiones gigantescas y con un aspecto tan suculento como simple en su composición....",
+								"publisher": "Directo al Paladar",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/685dcbf2-6c91-40db-a80e-5d14a0102482.jpeg",
+								"recommendation_id": "3f6e54bd-c311-4bd1-96cf-5543e76e9581",
+								"score": 1
+							},
+							{
+								"id": 362878227862968,
+								"url": "https://www.nationalgeographicla.com/historia/2026/01/la-historia-olvidada-del-hijo-de-william-shakespeare-la-muerte-que-pudo-cambiar-la-tragedia-mas-famosa-del-mundo?utm_source=firefox-newtab-es-es",
+								"title": "La historia olvidada del hijo de William Shakespeare: la muerte que pudo cambiar la tragedia más famosa del mundo",
+								"excerpt": "Aunque se sabe poco sobre la vida del único hijo de William Shakespeare, los historiadores afirman que su prematura muerte pudo haber influido en las obras más famosas del bardo.",
+								"publisher": "National Geographic",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/9e7b1953-37ea-483f-b71b-1571cb10a0e5.jpeg",
+								"recommendation_id": "60236825-4af3-4de5-a657-1c9703b0c3a9",
+								"score": 1
+							},
+							{
+								"id": 180887163331950,
+								"url": "https://www.revistaad.es/articulos/mick-jagger-chateau-francia?utm_source=firefox-newtab-es-es",
+								"title": "20 hectáreas de jardín, vistas al valle de Loira y hasta una pagoda japonesa: así es el espectacular ‘château’ de Mick Jagger al que vuelve cada año para celebrar su cumpleaños",
+								"excerpt": "Lejos de los focos, Mick Jagger encuentra refugio en el castillo de Fourchette, el lugar donde el líder de The Rolling Stones cambia el ritmo del rock por el de la vida sencilla.",
+								"publisher": "AD",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/9c670170-af17-4931-a458-ad5b02cbaa3b.jpeg",
+								"recommendation_id": "5b1f355e-3123-453a-bb72-d19324704610",
+								"score": 1
+							},
+							{
+								"id": 8246886771860232,
+								"url": "https://www.eleconomista.es/transportes-turismo/noticias/13725733/01/26/ryanair-aumenta-su-dominio-en-espana-con-record-de-pasajeros-en-pleno-enfrentamiento-con-aena.html?utm_source=firefox-newtab-es-es",
+								"title": "Ryanair aumenta su dominio en España con récord de pasajeros en pleno enfrentamiento con Aena",
+								"excerpt": "Más pasajeros, más cuota de mercado y mayor velocidad de crecimiento respecto a sus competidores. Son las cifras que la aerolínea Ryanair luce tras cerrar 2025 con números récord. ",
+								"publisher": "elEconomista.es",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/e8181df6-d389-4795-a33f-e957d485346d.jpeg",
+								"recommendation_id": "fd4b9a86-8d21-4b12-8dd9-c834b7411d5e",
+								"score": 1
+							},
+							{
+								"id": 4124812105083489,
+								"url": "https://www.xataka.com/movilidad/tren-se-esta-comiendo-al-avion-espana-motivo-muy-sencillo-aeropuertos-nos-agotan?utm_source=firefox-newtab-es-es",
+								"title": "El tren se está comiendo al avión en España por un motivo muy sencillo: los aeropuertos nos agotan",
+								"excerpt": "A pesar de que Renfe nos ha dado unos meses un tanto tortuosos en cuanto a su servicio y a los retrasos del AVE, lo cierto es que el tren sigue siendo un...",
+								"publisher": "Xataka",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/b0023a8f-1739-41be-8373-a1b7aa93919d.jpeg",
+								"recommendation_id": "9b867232-8a37-40c3-8a83-390d7d173fa5",
+								"score": 1
+							},
+							{
+								"id": 1023239914607746,
+								"url": "https://www.vogue.es/articulos/scripting-practica-manifestacion-viral-analisis?utm_source=firefox-newtab-es-es",
+								"title": "¿Qué es el ‘scripting’? La práctica de manifestación que se ha vuelto viral",
+								"excerpt": "Una técnica llena de ventajas, ideal para quienes quieren arrancar el año con intención, foco y presencia",
+								"publisher": "Vogue",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/0a798338-ff5e-45f8-a45b-a46246a8ca72.jpeg",
+								"recommendation_id": "3c83d3a8-671c-4233-a7c2-66a1fa598f23",
+								"score": 1
+							},
+							{
+								"id": 1081628284460073,
+								"url": "https://www.elle.com/es/living/viajes/a69995917/capadocia-burgalesa-cuevas-edad-media/?utm_source=firefox-newtab-es-es",
+								"title": "Esta preciosa región de Burgos que casi nadie conoce está llena de cuevas medievales y es perfecta para una escapada de invierno",
+								"excerpt": "Una preciosa región a conocer llena de cuevas rupestres que se habitaron en la Edad Media.",
+								"publisher": "ELLE",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/4b0d8ddd-fa37-4b49-be0a-fbb62e0bae72.jpeg",
+								"recommendation_id": "e48346f5-82d7-417e-b022-5de322d0a1cc",
+								"score": 1
+							},
+							{
+								"id": 371606847846391,
+								"url": "https://www.lavanguardia.com/magazine/protagonistas/20260114/11436752/yuja-wang-primer-concierto-chopin-primer-amor.html?utm_source=firefox-newtab-es-es",
+								"title": "Yuja Wang: “El primer concierto de Chopin es como el primer amor”",
+								"excerpt": "La pianista clásica describe la búsqueda de nuevos desafíos al iniciar su nueva gira mundial, hoy en el Palau de la Música",
+								"publisher": "La Vanguardia",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/a6e4e492-a07c-4d3e-9fa4-1cd59ac0aff7.jpeg",
+								"recommendation_id": "46d6d029-c066-49bf-877b-1bde7c1bd5cf",
+								"score": 1
+							},
+							{
+								"id": 4855051459842724,
+								"url": "https://www.ondacero.es/elecciones/aragon/como-votar-correo-elecciones-aragon-fechas-limite-depositar-papeleta_2026011369661251be7ae37724c1b69f.html?utm_source=firefox-newtab-es-es",
+								"title": "Cómo votar por correo en las elecciones de Aragón: las fechas límite para depositar la papeleta",
+								"excerpt": "Si optas por votar por correo, no podrás votar presencialmente el día de las elecciones.",
+								"publisher": "Onda Cero",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/929c241a-03b6-4c0b-9d69-13e093d728da.jpeg",
+								"recommendation_id": "a0ac910e-e001-4880-91bb-d68053631ece",
+								"score": 1
+							},
+							{
+								"id": 8840058171290896,
+								"url": "https://www.rtve.es/noticias/20260114/futuro-groenlandia-conclave-crucial-dinamarca-eeuu-casa-blanca/16894381.shtml?utm_source=firefox-newtab-es-es",
+								"title": "Dinamarca crea un grupo de contacto sobre Groenlandia ante las diferencias con EE.UU. y sus aliados enviarán tropas",
+								"excerpt": "Dinamarca crea un grupo de contacto sobre Groenlandia ante las diferencias con EE.UU. y sus aliados enviarán tropas",
+								"publisher": "RTVE",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/6d9218c4-5465-4ebb-bc07-994238dd6086.jpeg",
+								"recommendation_id": "6a942331-1f40-47a7-8850-c0599f218661",
+								"score": 1
+							},
+							{
+								"id": 5417790413296367,
+								"url": "https://es.knowablemagazine.org/content/articulo/tecnologia/2026/por-que-los-robots-no-pueden-doblar-ropa?utm_source=firefox-newtab-es-es",
+								"title": "¿Necesita doblar la ropa? No se lo pida a un robot",
+								"excerpt": "Para esta tarea, el toque humano sigue superando a las máquinas. Pero quizá no por mucho tiempo.",
+								"publisher": "Knowable en Español",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/9624e763-77cf-464b-b382-e51e2345f6ba.jpeg",
+								"recommendation_id": "91152ba6-3547-4bfd-a254-0091c494c15a",
+								"score": 1
+							},
+							{
+								"id": 8014470305268426,
+								"url": "https://www.traveler.es/articulos/los-destinos-a-los-que-no-podras-viajar-en-2026?utm_source=firefox-newtab-es-es",
+								"title": "Los destinos a los que no podrás viajar en 2026",
+								"excerpt": "Porque han desaparecido, porque han cerrado sus puertas o porque tienen nuevas normas de acceso, a estos destinos no podrás viajar este año. Si estabas pensando hacerlo, es el momento de cambiar de planes.",
+								"publisher": "Condé Nast Traveler",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/e5f181d2-652b-4d2e-a426-ad7313db7b58.jpeg",
+								"recommendation_id": "c5821409-d6b3-4d25-baaa-7ff37cbf2ea1",
+								"score": 1
+							},
+							{
+								"id": 3036922459983254,
+								"url": "https://miarevista.okdiario.com/recetas/crema-hinojo-patata-receta-deliciosa.html?utm_source=firefox-newtab-es-es",
+								"title": "Esta crema de patata con hinojo es perfecta para disfrutar de un plato de cuchara ligero en invierno (y muy fácil de hacer)",
+								"excerpt": "La patata y el hinojo crean un tándem perfecto en el paladar que refresca y, al mismo tiempo, apetece en invierno.",
+								"publisher": "Mia",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/486eba40-4e4c-4fbe-90ef-7ac400a5fe55.jpeg",
+								"recommendation_id": "93648956-7888-4515-978d-21a87c2695a4",
+								"score": 1
+							},
+							{
+								"id": 7819373575250859,
+								"url": "https://www.runnersworld.com/es/noticias-running/a69986618/andreas-almgren-europe-record-ruta-liebre-7-kilometros-tengo-mucho-mas-dentro-en-10k/?utm_source=firefox-newtab-es-es",
+								"title": "Andreas Almgren, el europeo de récord de la ruta: \"Hago 14 sesiones de entrenamiento por semana\"",
+								"excerpt": "El atleta sueco Andreas Almgren se ha convertido en la estrella del fondo europeo con récords continentales de 5.000 metros, 10K y media maratón y un gran salto desde que dejó de trabajar a tiempo parcial",
+								"publisher": "Runner's World",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/19d85451-e0cc-477f-a3ea-43787572df93.jpeg",
+								"recommendation_id": "363f7f19-6adf-4bfa-bee3-5553130f701c",
+								"score": 1
+							},
+							{
+								"id": 4285029030958559,
+								"url": "https://theconversation.com/comer-tiene-genero-como-los-estereotipos-influyen-en-nuestra-alimentacion-270689?utm_source=firefox-newtab-es-es",
+								"title": "Comer tiene género: cómo los estereotipos influyen en nuestra alimentación",
+								"excerpt": "Sin darnos cuenta, asociamos ciertos tipos de alimentos e incluso la cantidad de ingesta de los mismos con la masculinidad o la feminidad. Por ejemplo, es más habitual que en un restaurante  los hombres pidan carne roja, y las mujeres ensaladas.",
+								"publisher": "The Conversation",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/2f856363-bbbe-4d4d-97b7-6f2dcbb9b4b1.jpeg",
+								"recommendation_id": "1473b5db-ce4b-4e85-9fe0-812e7a0fbb13",
+								"score": 1
+							},
+							{
+								"id": 2493178982585047,
+								"url": "https://www.agenciasinc.es/Noticias/Hallan-mas-agujeros-negros-activos-en-galaxias-enanas-al-ver-mas-alla-del-resplandor-de-la-formacion-estelar?utm_source=firefox-newtab-es-es",
+								"title": "Hallan más agujeros negros activos en galaxias enanas al ver más allá del resplandor de la formación estelar",
+								"excerpt": "Un equipo de astrónomos analizó más de 8 000 galaxias cercanas y descubrió que los agujeros negros activos son entre dos y cinco veces más frecuentes en galaxias enanas de lo que se estimaba hasta ahora....",
+								"publisher": "Sinc",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/00f4770e-86a2-4a6a-a0a5-b1783bf4b5ab.jpeg",
+								"recommendation_id": "d4000a8b-bff7-4a15-adfe-8e8330e0ae30",
+								"score": 1
+							},
+							{
+								"id": 6989889783314830,
+								"url": "https://www.espinof.com/premios-goya/goya-2026-lista-completa-nominaciones-a-premios-cine-espanol?utm_source=firefox-newtab-es-es",
+								"title": "Lista completa de nominaciones a los Premios Goya 2026. 'Los domingos', 'Maspalomas' y 'Sirat' arrasan entre lo mejor del cine español",
+								"excerpt": "Los Premios Goya acaban de desvelar sus nominaciones, reconociendo así lo mejor del cine español del último año en una lectura de candidatos que han realizado...",
+								"publisher": "Espinof",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/8175aabb-6b6b-44ac-b1b1-40df7f50b4dc.jpeg",
+								"recommendation_id": "ea4596f3-2c0e-4d12-86ad-89bb0e76ab17",
+								"score": 1
+							},
+							{
+								"id": 364737472655441,
+								"url": "https://madridsecreto.co/lbts-dara-dos-conciertos-en-madrid-como-parte-de-su-gira-mundial-entradas-y-todo-lo-que-se-sabe-del-concierto-de-la-banda-surcoreana/?utm_source=firefox-newtab-es-es",
+								"title": "BTS Madrid 2026: entradas para sus dos conciertos y todo lo que se sabe de la gira de la banda de K-Pop surcoreana",
+								"excerpt": "BTS confirma dos conciertos en Madrid dentro de su gira mundial: la banda surcoreana dará sendos shows los días 26 y 27 de junio.",
+								"publisher": "Madrid Secreto",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/d4567b18-20b0-4591-9c11-65b67e00c8d0.jpeg",
+								"recommendation_id": "4a143a99-9a4e-4b5f-9ea7-260a01cf6573",
+								"score": 1
+							},
+							{
+								"id": 3363293419033672,
+								"url": "https://quo.eldiario.es/salud/q2601745697/el-riesgo-de-diabetes-no-depende-solo-del-peso?utm_source=firefox-newtab-es-es",
+								"title": "El riesgo de diabetes no depende solo del peso",
+								"excerpt": "Incluso las personas delgadas pueden tener un riesgo de diabetes elevado según un nuevo estudio que analiza la química de la microbiota ",
+								"publisher": "Quo",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/d566e12b-0be4-43c5-ab66-42c3e7ed2d07.jpeg",
+								"recommendation_id": "a4565e7e-9342-4d4e-9ad3-4bb896feec10",
+								"score": 1
+							},
+							{
+								"id": 4233945162316977,
+								"url": "https://es.wired.com/articulos/trump-abrio-la-carrera-espacial-contra-china-y-la-esta-perdiendo?utm_source=firefox-newtab-es-es",
+								"title": "Trump abrió la carrera espacial contra China y la está perdiendo",
+								"excerpt": "Un consejo: si quieres que la gente vuelva a la Luna, no destruyas la agencia que la lleva.",
+								"publisher": "WIRED",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/7829d4ba-6fc5-4483-b57d-4a5373fcd2bd.jpeg",
+								"recommendation_id": "3f1e205d-55cb-4576-9220-4c2a08209d42",
+								"score": 1
+							}
+						],
+						"status": "success"
+					}
+				}
+			},
+			"loaded": true
+		},
+		"spocs": {
+			"spocs_endpoint": "https://spocs.getpocket.com/spocs",
+			"lastUpdated": 1768468931366,
+			"data": {
+				"settings": {
+					"feature_flags": {
+						"collections": false,
+						"spoc_v2": true
+					},
+					"spocsPerNewTabs": 1,
+					"domainAffinityParameterSets": {
+						"default": {
+							"combinedDomainFactor": 0.5,
+							"frequencyFactor": 0.5,
+							"itemScoreFactor": 1,
+							"multiDomainBoost": 0,
+							"perfectCombinedDomainScore": 2,
+							"perfectFrequencyVisits": 10,
+							"recencyFactor": 0.5
+						},
+						"fully-personalized": {
+							"combinedDomainFactor": 0.5,
+							"frequencyFactor": 0.5,
+							"itemScoreFactor": 0.01,
+							"multiDomainBoost": 0,
+							"perfectCombinedDomainScore": 2,
+							"perfectFrequencyVisits": 10,
+							"recencyFactor": 0.5
+						},
+						"fully-personalized-domains": {
+							"combinedDomainFactor": 0.5,
+							"frequencyFactor": 0.5,
+							"itemScoreFactor": 0.01,
+							"multiDomainBoost": 0,
+							"perfectCombinedDomainScore": 10,
+							"perfectFrequencyVisits": 1,
+							"recencyFactor": 0.5
+						}
+					},
+					"timeSegments": [
+						{
+							"id": "week-1",
+							"startTime": 432000,
+							"endTime": 0,
+							"weightPosition": 1
+						},
+						{
+							"id": "week-2",
+							"startTime": 864000,
+							"endTime": 432000,
+							"weightPosition": 1
+						},
+						{
+							"id": "week-3",
+							"startTime": 1296000,
+							"endTime": 864000,
+							"weightPosition": 1
+						},
+						{
+							"id": "week-4",
+							"startTime": 1728000,
+							"endTime": 1296000,
+							"weightPosition": 1
+						},
+						{
+							"id": "week-5",
+							"startTime": 2160000,
+							"endTime": 1728000,
+							"weightPosition": 1
+						},
+						{
+							"id": "week-6",
+							"startTime": 2592000,
+							"endTime": 2160000,
+							"weightPosition": 1
+						}
+					]
+				},
+				"spocs": {
+					"title": "",
+					"context": "",
+					"items": []
+				}
+			},
+			"loaded": true,
+			"frequency_caps": [],
+			"blocked": [],
+			"placements": [
+				{
+					"name": "sponsored-topsites",
+					"ad_types": [
+						3120
+					],
+					"zone_ids": [
+						280143
+					]
+				},
+				{
+					"name": "spocs",
+					"ad_types": [
+						3617
+					],
+					"zone_ids": [
+						217758,
+						217995
+					]
+				}
+			]
+		},
+		"experimentData": {
+			"utmSource": "pocket-newtab"
+		},
+		"recentSavesData": [],
+		"isUserLoggedIn": false,
+		"recentSavesEnabled": false,
+		"pocketButtonEnabled": true,
+		"saveToPocketCard": true,
+		"hideDescriptions": false,
+		"compactImages": false,
+		"imageGradient": false,
+		"newSponsoredLabel": false,
+		"titleLines": 3,
+		"descLines": 3,
+		"readTime": true
+	},
+	"Search": {
+		"fakeFocus": false,
+		"hide": false
+	},
+	"Wallpapers": {
+		"wallpaperList": [],
+		"highlightSeenCounter": {
+			"value": 0
+		},
+		"categories": []
+	},
+	"Weather": {
+		"initialized": false,
+		"lastUpdated": null,
+		"query": "",
+		"suggestions": [],
+		"locationData": {
+			"city": "",
+			"adminArea": "",
+			"country": ""
+		},
+		"searchActive": false,
+		"locationSearchString": "",
+		"suggestedLocations": []
+	}
+};
+
+�C�h2�           ih�I�s����       :about:home alt-data 1;78221,script version 20250714124554  5

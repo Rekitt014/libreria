@@ -1,0 +1,1767 @@
+1.2
+lxde-applications.menu+hidden
+18
+D/home/maria-profesora/.local/share/desktop-directories
+D/usr/local/share/desktop-directories
+D/usr/share/desktop-directories
+D/usr/share/gdm/desktop-directories
+D/var/lib/menu-xdg/desktop-directories
+D/var/lib/menu-xdg/desktop-directories/menu-xdg
+D/home/maria-profesora/.local/share/applications
+D/usr/local/share/applications
+D/usr/share/applications
+D/usr/share/applications/screensavers
+D/usr/share/gdm/applications
+D/var/lib/menu-xdg/applications
+D/var/lib/menu-xdg/applications/menu-xdg
+D/etc/xdg/menus/applications-merged
+D/home/maria-profesora/.config/menus/applications-merged
+F/home/maria-profesora/.config/menus/lxde-applications.menu
+F/etc/xdg/menus/lxde-applications.menu
+F/etc/xdg/menus/debian-menu.menu
+MATE;Unity;Razor;TDE;Old;
++Applications
+Aplicaciones
+Aplicaciones
+applications-other
+lxde-menu-applications.directory
+2
+0
++Universal Access
+Acceso universal
+Preferencias del acceso universal
+preferences-desktop-accessibility
+lxde-utility-accessibility.directory
+2
+4
+
++Accessories
+Accesorios
+Accesorios del escritorio
+applications-accessories
+lxde-utility.directory
+2
+0
+-yelp.desktop
+Ayuda
+Obtenga ayuda acerca de GNOME
+org.gnome.Yelp
+
+8
+
+yelp %u
+2
+66
+
+
+GNOME;GTK;Core;Documentation;Utility
+documentación,información,manual,ayuda
+-org.gnome.Screenshot.desktop
+Captura de pantalla
+Guarde imágenes de su pantalla o de ventanas individuales
+org.gnome.Screenshot
+
+8
+
+gnome-screenshot --interactive
+2
+-5
+
+
+GTK;GNOME;Utility;X-GNOME-Utilities
+pantallazo,capturar,imprimir
+-org.gnome.DiskUtility.desktop
+Discos
+Gestione dispositivos y soportes
+org.gnome.DiskUtility
+
+8
+
+gnome-disks
+2
+0
+
+
+GNOME;GTK;Utility;X-GNOME-Utilities
+disco,dispositivo,volumen,disco duro,hdd,disco,cdrom,dvd,partición,iso,imagen,copia de respaldo,restaurar,prueba de rendimiento,raid,luks,cifrado,S.M.A.R.T.,smart
+-galculator.desktop
+Galculator
+Realizar cálculos sencillos y científicos
+galculator
+
+8
+
+galculator
+2
+0
+
+
+Utility
+
+-debian-reference-common.desktop
+Guía de referencia Debian
+Debian Reference Guide
+debian-reference
+
+8
+
+debian-reference
+0
+0
+
+
+Utility
+user,shell,command,documentation,manual,help,guide,debian
+-gucharmap.desktop
+Mapa de caracteres
+Inserte caracteres especiales en los documentos
+accessories-character-map
+
+8
+
+gucharmap
+2
+0
+
+
+GNOME;GTK;Utility
+tipografía,unicode
+-org.xfce.mousepad.desktop
+Mousepad
+Editor de texto simple
+org.xfce.mousepad
+
+8
+Editor de texto
+mousepad %U
+2
+0
+
+
+Utility;TextEditor;GTK
+
+-parcellite.desktop
+Parcellite
+Lightweight GTK+ clipboard manager
+parcellite
+
+8
+Gestor del portapapeles
+parcellite
+0
+1023
+
+
+GTK;GNOME;Application;Utility
+clipboard,manager,copy,paste
+-vim.desktop
+Vim
+Editar archivos de texto
+gvim
+
+8
+Editor de texto
+vim %F
+1
+0
+vim
+
+Utility;TextEditor
+Texto,editor
+-gpicview.desktop
+Visor de imágenes
+Vea sus imágenes fácilmente
+gpicview
+
+8
+Visor de imágenes
+gpicview %f
+2
+0
+
+
+Graphics;Utility;Core;GTK;Viewer;RasterGraphics;2DGraphics;Photography
+graphics,pictures,viever,photography
+-xarchiver.desktop
+Xarchiver
+Un gestor de archivos comprimidos basado solo en GTK+
+xarchiver
+
+8
+Gestor de archivos comprimidos
+xarchiver %f
+2
+0
+
+
+GTK;Archiving;Compression;Utility
+GTK,Android,archivado,archivador,biblioteca,compresión,compresor,interfaz,libro de cómic,7-zip,7z,7za,7zip,7zr,7zz,apk,ar,arj,bz2,bzip2,cab,cbz,compress,cpio,deb,epub,exe,gtar,gunzip,gz,gzip,iso,jar,jsonlz4,lbzip2,lha,lrz,lrzip,lsar,lunzip,lz,lz4,lzh,lzip,lzma,lzo,lzop,mksquashfs,mozlz4,oxt,pbzip2,pigz,plzip,rar,rar4,rar5,rpm,snap,squashfs,tar,unar,unarchiver,unarj,unrar,unsquashfs,unzip,xpi,xz,zip,zpaq,zst,Zstandard,zstd
+
++Debian
+Debian
+
+debian-logo
+debian.directory
+2
+0
++Applications
+Aplicaciones
+
+debian-applications
+debian-applications.directory
+5
+0
++Accessibility
+Accesibilidad
+
+debian-applications-accessibility
+debian-applications-accessibility.directory
+5
+0
+-menu-xdg-X-Debian-Applications-Accessibility-xmag.desktop
+Xmag
+Xmag: magnify parts of the X screen
+
+X-Debian-Applications-Accessibility-xmag.desktop
+12
+
+xmag
+0
+0
+
+
+X-Debian-Applications-Accessibility
+
+
++Science
+Ciencia
+
+debian-applications-science
+debian-applications-science.directory
+5
+0
++Mathematics
+Matemáticas
+
+debian-applications-science-mathematics
+debian-applications-science-mathematics.directory
+5
+0
+-menu-xdg-X-Debian-Applications-Science-Mathematics-bc.desktop
+Bc
+
+
+X-Debian-Applications-Science-Mathematics-bc.desktop
+12
+
+/usr/bin/bc
+1
+0
+
+
+X-Debian-Applications-Science-Mathematics
+
+-menu-xdg-X-Debian-Applications-Science-Mathematics-xcalc.desktop
+Xcalc
+Xcalc: scientific calculator for X
+
+X-Debian-Applications-Science-Mathematics-xcalc.desktop
+12
+
+xcalc
+0
+0
+
+
+X-Debian-Applications-Science-Mathematics
+
+
+
++Shells
+Consolas
+
+debian-applications-shells
+debian-applications-shells.directory
+5
+0
+-menu-xdg-X-Debian-Applications-Shells-bash.desktop
+Bash
+
+
+X-Debian-Applications-Shells-bash.desktop
+12
+
+/bin/bash --login
+1
+0
+
+
+X-Debian-Applications-Shells
+
+-menu-xdg-X-Debian-Applications-Shells-dash.desktop
+Dash
+
+
+X-Debian-Applications-Shells-dash.desktop
+12
+
+/bin/dash -i
+1
+0
+
+
+X-Debian-Applications-Shells
+
+-menu-xdg-X-Debian-Applications-Shells-sh.desktop
+Sh
+
+
+X-Debian-Applications-Shells-sh.desktop
+12
+
+/bin/sh --login
+1
+0
+
+
+X-Debian-Applications-Shells
+
+
++Editors
+Editores
+
+debian-applications-editors
+debian-applications-editors.directory
+5
+0
+-menu-xdg-X-Debian-Applications-Editors-xedit.desktop
+Xedit
+Xedit: a simple text editor for X
+
+X-Debian-Applications-Editors-xedit.desktop
+12
+
+xedit
+0
+0
+
+
+X-Debian-Applications-Editors
+
+
++Graphics
+Gráficos
+
+debian-applications-graphics
+debian-applications-graphics.directory
+5
+0
+-menu-xdg-X-Debian-Applications-Graphics-x_window_snapshot.desktop
+X Window Snapshot
+X Window Snapshot: take snapshot of any X window (xwd|xwud)
+
+X-Debian-Applications-Graphics-x_window_snapshot.desktop
+12
+
+xwd | xwud
+0
+0
+
+
+X-Debian-Applications-Graphics
+
+
++Network
+Red
+
+debian-applications-network
+debian-applications-network.directory
+5
+0
++Communication
+Comunicación
+
+debian-applications-network-communication
+debian-applications-network-communication.directory
+5
+0
+-menu-xdg-X-Debian-Applications-Network-Communication-xbiff.desktop
+Xbiff
+Xbiff: mailbox flag for X
+
+X-Debian-Applications-Network-Communication-xbiff.desktop
+12
+
+xbiff
+0
+0
+
+
+X-Debian-Applications-Network-Communication
+
+
++Web Browsing
+Navegación web
+
+debian-applications-network-web-browsing
+debian-applications-network-web-browsing.directory
+5
+0
+-menu-xdg-X-Debian-Applications-Network-Web-Browsing-lynx.desktop
+Lynx
+
+
+X-Debian-Applications-Network-Web-Browsing-lynx.desktop
+12
+
+lynx
+1
+0
+
+
+X-Debian-Applications-Network-Web-Browsing
+
+
++File Transfer
+Transferencias de archivos
+
+debian-applications-network-file-transfer
+debian-applications-network-file-transfer.directory
+5
+0
+-menu-xdg-X-Debian-Applications-Network-File-Transfer-deluge.desktop
+Deluge
+Deluge BitTorrent Client
+/usr/share/pixmaps/deluge.xpm
+X-Debian-Applications-Network-File-Transfer-deluge.desktop
+12
+
+/usr/bin/deluge
+0
+0
+
+
+X-Debian-Applications-Network-File-Transfer
+
+
+
++System
+Sistema
+
+debian-applications-system
+debian-applications-system.directory
+5
+0
++Administration
+Administración
+
+debian-applications-system-administration
+debian-applications-system-administration.directory
+5
+0
+-menu-xdg-X-Debian-Applications-System-Administration-debian_task_selector.desktop
+Debian Task selector
+
+
+X-Debian-Applications-System-Administration-debian_task_selector.desktop
+12
+
+su-to-root -c tasksel
+1
+0
+
+
+X-Debian-Applications-System-Administration
+
+-menu-xdg-X-Debian-Applications-System-Administration-editres.desktop
+Editres
+Editres: resource editor for X Toolkit applications
+
+X-Debian-Applications-System-Administration-editres.desktop
+12
+
+editres
+0
+0
+
+
+X-Debian-Applications-System-Administration
+
+-menu-xdg-X-Debian-Applications-System-Administration-xclipboard.desktop
+Xclipboard
+Xclipboard: clipboard for text cut and paste operations in X
+
+X-Debian-Applications-System-Administration-xclipboard.desktop
+12
+
+xclipboard
+0
+0
+
+
+X-Debian-Applications-System-Administration
+
+-menu-xdg-X-Debian-Applications-System-Administration-xfontsel.desktop
+Xfontsel
+Xfontsel: font viewer/selector for X
+
+X-Debian-Applications-System-Administration-xfontsel.desktop
+12
+
+xfontsel
+0
+0
+
+
+X-Debian-Applications-System-Administration
+
+-menu-xdg-X-Debian-Applications-System-Administration-xkill.desktop
+Xkill
+Xkill: tool to kill X clients by clicking on their windows
+
+X-Debian-Applications-System-Administration-xkill.desktop
+12
+
+xkill
+0
+0
+
+
+X-Debian-Applications-System-Administration
+
+-menu-xdg-X-Debian-Applications-System-Administration-xrefresh.desktop
+Xrefresh
+Xrefresh: redraw X screen
+
+X-Debian-Applications-System-Administration-xrefresh.desktop
+12
+
+xrefresh
+0
+0
+
+
+X-Debian-Applications-System-Administration
+
+
++Hardware
+Hardware
+
+debian-applications-system-hardware
+debian-applications-system-hardware.directory
+5
+0
+-menu-xdg-X-Debian-Applications-System-Hardware-xvidtune.desktop
+Xvidtune
+Xvidtune: tool for customizing X server modelines
+
+X-Debian-Applications-System-Hardware-xvidtune.desktop
+12
+
+xvidtune
+0
+0
+
+
+X-Debian-Applications-System-Hardware
+
+
++Monitoring
+Monitorización
+
+debian-applications-system-monitoring
+debian-applications-system-monitoring.directory
+5
+0
+-menu-xdg-X-Debian-Applications-System-Monitoring-pstree.desktop
+Pstree
+
+/usr/share/pixmaps/pstree16.xpm
+X-Debian-Applications-System-Monitoring-pstree.desktop
+12
+
+/usr/bin/pstree.x11
+1
+0
+
+
+X-Debian-Applications-System-Monitoring
+
+-menu-xdg-X-Debian-Applications-System-Monitoring-xconsole.desktop
+Xconsole
+Xconsole: monitor system console messages with X
+
+X-Debian-Applications-System-Monitoring-xconsole.desktop
+12
+
+xconsole -file /dev/xconsole
+0
+0
+
+
+X-Debian-Applications-System-Monitoring
+
+-menu-xdg-X-Debian-Applications-System-Monitoring-xev.desktop
+Xev
+Xev: display X events
+
+X-Debian-Applications-System-Monitoring-xev.desktop
+12
+
+x-terminal-emulator -e xev
+0
+0
+
+
+X-Debian-Applications-System-Monitoring
+
+-menu-xdg-X-Debian-Applications-System-Monitoring-xload.desktop
+Xload
+Xload: system load average display for X
+
+X-Debian-Applications-System-Monitoring-xload.desktop
+12
+
+xload
+0
+0
+
+
+X-Debian-Applications-System-Monitoring
+
+
+
++Viewers
+Visores
+
+debian-applications-viewers
+debian-applications-viewers.directory
+5
+0
+-menu-xdg-X-Debian-Applications-Viewers-xditview.desktop
+Xditview
+Xditview: a ditroff file viewer for X
+
+X-Debian-Applications-Viewers-xditview.desktop
+12
+
+xditview
+0
+0
+
+
+X-Debian-Applications-Viewers
+
+
+
++Help
+Ayuda
+
+debian-help
+debian-help.directory
+5
+0
+-menu-xdg-X-Debian-Help-xman.desktop
+Xman
+Xman: manual page browser for X
+
+X-Debian-Help-xman.desktop
+12
+
+xman
+0
+0
+
+
+X-Debian-Help
+
+
++Games
+Juegos
+
+debian-games
+debian-games.directory
+5
+0
++Toys
+Juguetes
+
+debian-games-toys
+debian-games-toys.directory
+5
+0
+-menu-xdg-X-Debian-Games-Toys-oclock.desktop
+Oclock
+Oclock: analog clock for X
+
+X-Debian-Games-Toys-oclock.desktop
+12
+
+oclock
+0
+0
+
+
+X-Debian-Games-Toys
+
+-menu-xdg-X-Debian-Games-Toys-xclock_(analog).desktop
+Xclock (analog)
+Xclock (analog): analog clock for X
+
+X-Debian-Games-Toys-xclock_(analog).desktop
+12
+
+xclock -analog
+0
+0
+
+
+X-Debian-Games-Toys
+
+-menu-xdg-X-Debian-Games-Toys-xclock_(digital).desktop
+Xclock (digital)
+Xclock (digital): digital clock for X
+
+X-Debian-Games-Toys-xclock_(digital).desktop
+12
+
+xclock -digital -update 1
+0
+0
+
+
+X-Debian-Games-Toys
+
+-menu-xdg-X-Debian-Games-Toys-xeyes.desktop
+Xeyes
+Xeyes: demo in which a pair of eyes follow the mouse pointer in X
+
+X-Debian-Games-Toys-xeyes.desktop
+12
+
+xeyes
+0
+0
+
+
+X-Debian-Games-Toys
+
+-menu-xdg-X-Debian-Games-Toys-xlogo.desktop
+Xlogo
+Xlogo: demo which displays the X logo
+
+X-Debian-Games-Toys-xlogo.desktop
+12
+
+xlogo
+0
+0
+
+
+X-Debian-Games-Toys
+
+
+
++Screen
+Pantalla
+
+debian-screen
+debian-screen.directory
+5
+0
++Locking
+Bloqueapantallas
+
+debian-screen-locking
+debian-screen-locking.directory
+5
+0
+-menu-xdg-X-Debian-Screen-Locking-lock_screen_(xscreensaver).desktop
+Lock Screen (XScreenSaver)
+
+
+X-Debian-Screen-Locking-lock_screen_(xscreensaver).desktop
+12
+
+/usr/bin/xscreensaver-command -lock
+0
+0
+
+
+X-Debian-Screen-Locking
+
+
++Saving
+Salvapantallas
+
+debian-screen-saving
+debian-screen-saving.directory
+5
+0
+-menu-xdg-X-Debian-Screen-Saving-activate_screensaver_(next).desktop
+Activate ScreenSaver (Next)
+
+
+X-Debian-Screen-Saving-activate_screensaver_(next).desktop
+12
+
+/usr/bin/xscreensaver-command -next
+0
+0
+
+
+X-Debian-Screen-Saving
+
+-menu-xdg-X-Debian-Screen-Saving-activate_screensaver_(previous).desktop
+Activate ScreenSaver (Previous)
+
+
+X-Debian-Screen-Saving-activate_screensaver_(previous).desktop
+12
+
+/usr/bin/xscreensaver-command -prev
+0
+0
+
+
+X-Debian-Screen-Saving
+
+-menu-xdg-X-Debian-Screen-Saving-activate_screensaver_(random).desktop
+Activate ScreenSaver (Random)
+
+
+X-Debian-Screen-Saving-activate_screensaver_(random).desktop
+12
+
+/usr/bin/xscreensaver-command -activate
+0
+0
+
+
+X-Debian-Screen-Saving
+
+-menu-xdg-X-Debian-Screen-Saving-demo_screen_hacks.desktop
+Demo Screen Hacks
+
+
+X-Debian-Screen-Saving-demo_screen_hacks.desktop
+12
+
+/usr/bin/xscreensaver-command -demo
+0
+0
+
+
+X-Debian-Screen-Saving
+
+-menu-xdg-X-Debian-Screen-Saving-disable_xscreensaver.desktop
+Disable XScreenSaver
+
+
+X-Debian-Screen-Saving-disable_xscreensaver.desktop
+12
+
+/usr/bin/xscreensaver-command -exit
+0
+0
+
+
+X-Debian-Screen-Saving
+
+-menu-xdg-X-Debian-Screen-Saving-enable_xscreensaver.desktop
+Enable XScreenSaver
+
+
+X-Debian-Screen-Saving-enable_xscreensaver.desktop
+12
+
+/usr/bin/xscreensaver
+0
+0
+
+
+X-Debian-Screen-Saving
+
+-menu-xdg-X-Debian-Screen-Saving-reinitialize_xscreensaver.desktop
+Reinitialize XScreenSaver
+
+
+X-Debian-Screen-Saving-reinitialize_xscreensaver.desktop
+12
+
+/usr/bin/xscreensaver-command -restart
+0
+0
+
+
+X-Debian-Screen-Saving
+
+-menu-xdg-X-Debian-Screen-Saving-screensaver_preferences.desktop
+ScreenSaver Preferences
+
+
+X-Debian-Screen-Saving-screensaver_preferences.desktop
+12
+
+/usr/bin/xscreensaver-command -prefs
+0
+0
+
+
+X-Debian-Screen-Saving
+
+
+
+
++Education
+Educación
+
+applications-science
+lxde-education.directory
+2
+4
+
++Graphics
+Gráficos
+Aplicaciones gráficas
+applications-graphics
+lxde-graphics.directory
+2
+0
+-libreoffice-draw.desktop
+LibreOffice Draw
+Create and edit drawings, flow charts and logos
+libreoffice-draw
+
+8
+Drawing Program
+libreoffice --draw %U
+2
+0
+
+
+Office;FlowChart;Graphics;2DGraphics;VectorGraphics
+Vector,Schema,Diagram,Layout,OpenDocument Graphics,Microsoft Publisher,Microsoft Visio,Corel Draw,cdr,odg,svg,pdf,vsd
+-org.gnome.Evince.desktop
+Visor de documentos
+Vea documentos de varias páginas
+org.gnome.Evince
+
+8
+
+evince %U
+2
+0
+evince
+
+GNOME;GTK;Office;Viewer;Graphics;2DGraphics;VectorGraphics
+pdf,ps,postscript,dvi,xps,djvu,tiff,documento,presentación,visor,evince
+-org.gnome.Evince-previewer.desktop
+Vista previa de impresión
+Previsualizar antes de imprimir
+document-print-preview
+
+8
+
+evince-previewer %U
+6
+0
+evince-previewer
+
+GNOME;GTK;Office;Viewer;Graphics;2DGraphics;VectorGraphics
+
+-xsane.desktop
+XSane
+Un programa para trabajar con escáners. Se puede utilizar como una herramienta para escanear, copiar, OCR y fax.
+xsane
+
+8
+Programa de escaneo de imágenes
+xsane
+2
+0
+
+
+Application;Graphics;GTK;RasterGraphics;Scanning;OCR;2DGraphics
+scannerfrontend
+
++System
+Herramientas del sistema
+Configuración y monitorización del sistema
+applications-system
+lxde-system-tools.directory
+2
+0
+-redhat-usermount.desktop
+Administración del disco
+Montar y desmontar sistemas de ficheros
+disks
+
+8
+
+usermount
+0
+0
+
+
+X-Red-Hat-Base;System
+
+-pcmanfm.desktop
+Gestor de archivos PCManFM
+Explore el sistema de archivos y gestione los archivos
+system-file-manager
+
+8
+Gestor de archivos
+pcmanfm %U
+2
+0
+
+
+System;FileTools;FileManager;Utility;Core;GTK
+
+-lxtask.desktop
+Gestor de tareas
+Gestione los procesos en ejecución
+utilities-system-monitor
+
+8
+Gestor de procesos
+lxtask
+2
+0
+
+
+GTK;System;Monitor
+tarea,finalizar,suspender,procesador,memoria,monitorización,desempeño
+-lxterminal.desktop
+LXTerminal
+Utilice la línea de órdenes
+lxterminal
+
+8
+Terminal
+lxterminal
+0
+0
+lxterminal
+
+GTK;System;TerminalEmulator
+consola,línea de órdenes,ejecutar
+-lxde-x-terminal-emulator.desktop
+Terminal emulator
+Terminal Emulator
+terminal
+
+8
+Terminal Emulator
+/usr/bin/x-terminal-emulator
+6
+0
+
+
+System;TerminalEmulator;Utility
+
+-zutty.desktop
+Zutty
+Zero-cost Unicode Teletype
+zutty
+
+8
+
+zutty
+0
+0
+
+
+System;TerminalEmulator
+shell,prompt,command,commandline,cmd
+
++Internet
+Internet
+Programas para acceso a Internet, tales como web y correo electrónico
+applications-internet
+lxde-network.directory
+2
+0
+-deluge.desktop
+Deluge
+Download and share files over BitTorrent
+deluge
+
+8
+BitTorrent Client
+deluge-gtk %U
+2
+0
+deluge-gtk
+
+Network;FileTransfer;P2P;GTK
+
+-firefox-esr.desktop
+Firefox ESR
+Navegue por la web
+firefox-esr
+
+8
+Navegador web
+/usr/lib/firefox-esr/firefox-esr %u
+2
+0
+
+
+Network;WebBrowser
+
+-lxde-x-www-browser.desktop
+Web Browser
+
+web-browser
+
+8
+X Web Browser
+/usr/bin/x-www-browser %u
+4
+0
+
+
+GTK;WebBrowser;Network
+
+
++Games
+Juegos
+Juegos y distracciones
+applications-games
+lxde-game.directory
+2
+4
+
++Office
+Oficina
+Aplicaciones de oficina
+applications-office
+lxde-office.directory
+2
+0
+-libreoffice-calc.desktop
+LibreOffice Calc
+Perform calculations, analyze information and manage lists in spreadsheets
+libreoffice-calc
+
+8
+Spreadsheet
+libreoffice --calc %U
+2
+0
+
+
+Office;Spreadsheet
+Accounting,Stats,OpenDocument Spreadsheet,Chart,Microsoft Excel,Microsoft Works,OpenOffice Calc,ods,xls,xlsx
+-libreoffice-draw.desktop
+LibreOffice Draw
+Create and edit drawings, flow charts and logos
+libreoffice-draw
+
+8
+Drawing Program
+libreoffice --draw %U
+2
+0
+
+
+Office;FlowChart;Graphics;2DGraphics;VectorGraphics
+Vector,Schema,Diagram,Layout,OpenDocument Graphics,Microsoft Publisher,Microsoft Visio,Corel Draw,cdr,odg,svg,pdf,vsd
+-libreoffice-impress.desktop
+LibreOffice Impress
+Create and edit presentations for slideshows, meetings and Web pages
+libreoffice-impress
+
+8
+Presentation
+libreoffice --impress %U
+2
+0
+
+
+Office;Presentation
+Slideshow,Slides,OpenDocument Presentation,Microsoft PowerPoint,Microsoft Works,OpenOffice Impress,odp,ppt,pptx
+-libreoffice-math.desktop
+LibreOffice Math
+Create and edit scientific formulas and equations
+libreoffice-math
+
+8
+Formula Editor
+libreoffice --math %U
+2
+-3
+
+
+Office;Math
+Equation,OpenDocument Formula,Formula,odf,MathML
+-libreoffice-startcenter.desktop
+LibreOffice Start Center
+El conjunto de aplicaciones de productividad ofimática compatible con el formato de documentos abierto y estandarizado ODF. Con el apoyo de The Document Foundation.
+libreoffice-startcenter
+
+8
+Programas de oficina
+libreoffice %U
+2
+0
+
+
+Office;X-Red-Hat-Base;X-SuSE-Core-Office;X-MandrivaLinux-Office-Other
+
+-libreoffice-writer.desktop
+LibreOffice Writer
+Create and edit text and graphics in letters, reports, documents and Web pages
+libreoffice-writer
+
+8
+Word Processor
+libreoffice --writer %U
+2
+0
+
+
+Office;WordProcessor
+Text,Letter,Fax,Document,OpenDocument Text,Microsoft Word,Microsoft Works,Lotus WordPro,OpenOffice Writer,CV,odt,doc,docx,rtf
+-org.gnome.Evince.desktop
+Visor de documentos
+Vea documentos de varias páginas
+org.gnome.Evince
+
+8
+
+evince %U
+2
+0
+evince
+
+GNOME;GTK;Office;Viewer;Graphics;2DGraphics;VectorGraphics
+pdf,ps,postscript,dvi,xps,djvu,tiff,documento,presentación,visor,evince
+-org.gnome.Evince-previewer.desktop
+Vista previa de impresión
+Previsualizar antes de imprimir
+document-print-preview
+
+8
+
+evince-previewer %U
+6
+0
+evince-previewer
+
+GNOME;GTK;Office;Viewer;Graphics;2DGraphics;VectorGraphics
+
+
++Other
+Otras
+Aplicaciones que no entran en otras categorías
+applications-other
+lxde-other.directory
+2
+0
+-lxde-screenlock.desktop
+Bloqueo de pantalla
+Bloquear pantalla
+system-lock-screen
+
+8
+
+lxlock
+4
+0
+lxlock
+
+
+
+-lxde-logout.desktop
+Cerrar sesión
+Cerrar sesión, apagar o reiniciar
+gnome-logout
+
+8
+
+lxde-logout
+4
+0
+lxsession-logout
+
+
+
+-notification-daemon.desktop
+Demonio de notificación
+Mostrar notificaciones
+
+
+8
+
+/usr/lib/notification-daemon/notification-daemon
+4
+0
+
+
+
+
+-gnome-disk-image-writer.desktop
+Escritor de imágenes de disco
+Escribir imágenes de disco a dispositivos
+drive-removable-media
+
+8
+
+gnome-disks --restore-disk-image %U
+4
+0
+
+
+
+
+-libreoffice-xsltfilter.desktop
+LibreOffice XSLT based filters
+
+
+
+8
+Filtros basados en XSLT
+libreoffice %U
+6
+0
+
+
+
+
+-gnome-disk-image-mounter.desktop
+Montador de imágenes de discos
+Montar imágenes de discos
+drive-removable-media
+
+8
+
+gnome-disk-image-mounter %U
+4
+0
+
+
+
+
+-openbox.desktop
+Openbox
+
+openbox
+
+8
+
+openbox
+4
+0
+
+
+
+wm,windowmanager,window,manager,gnome
+-gcr-prompter.desktop
+Petición de acceso
+Desbloquear el acceso a contraseñas y otros secretos
+security-medium
+
+8
+
+/usr/libexec/gcr-prompter
+4
+0
+
+
+
+
+-xdg-desktop-portal-gtk.desktop
+Portal
+
+applications-system-symbolic
+
+8
+
+/usr/libexec/xdg-desktop-portal-gtk
+4
+0
+
+
+
+
+-gcr-viewer.desktop
+Ver archivo
+
+
+
+8
+
+/usr/bin/gcr-viewer
+4
+0
+
+
+
+
+
++Development
+Programación
+Herramientas para el desarrollo del software
+applications-development
+lxde-development.directory
+2
+0
+-python3.11.desktop
+Python (v3.11)
+Python Interpreter (v3.11)
+/usr/share/pixmaps/python3.11.xpm
+
+8
+
+/usr/bin/python3.11
+7
+0
+
+
+Development
+
+
++Multimedia
+Sonido y vídeo
+Menú multimedia
+applications-multimedia
+lxde-audio-video.directory
+2
+0
+-smplayer_enqueue.desktop
+Añadir a la lista de reproducción de SMPlayer
+Añade fichero(s) a la lista de reproducción de SMPlayer
+smplayer
+
+8
+
+smplayer -add-to-playlist %U
+4
+0
+
+
+Qt;AudioVideo;Player;Video
+
+-audacious.desktop
+Audacious
+Escuchar música
+audacious
+
+8
+Reproductor de música
+audacious %U
+0
+0
+audacious
+
+AudioVideo;Audio;Player;GTK
+audio,player,audacious,music,gtk
+-pavucontrol.desktop
+Control de volumen de PulseAudio
+Ajustar el nivel de volumen
+multimedia-volume-control
+
+8
+Control de volumen
+pavucontrol
+2
+0
+
+
+AudioVideo;Audio;Mixer;GTK;Settings;X-XFCE-SettingsDialog;X-XFCE-HardwareSettings
+pavucontrol,micrófono,volumen,fundido,balance,auriculares,altavoces,cascos,audio,mezclador,salida,entrada,dispositivos,reproducción,grabación,sonidos del sistema,tarjeta de sonido,configuración,preferencias
+-mpv.desktop
+mpv Media Player
+Reproduzca vídeos y canciones
+mpv
+
+8
+Multimedia player
+mpv --player-operation-mode=pseudo-gui -- %U
+0
+0
+mpv
+
+AudioVideo;Audio;Video;Player;TV
+mpv,media,player,video,audio,tv
+-smplayer.desktop
+SMPlayer
+A great MPlayer front-end
+smplayer
+
+8
+Media Player
+smplayer %U
+0
+0
+
+
+Qt;AudioVideo;Player;Video
+movie,player,media,kde,qt
+
+-
++DesktopSettings
+Preferencias
+Preferencias personales
+preferences-desktop
+lxde-settings.directory
+2
+0
+-lxrandr.desktop
+Ajustes del monitor
+Cambiar la resolución de la pantalla y configurar monitores externos
+video-display
+
+8
+
+lxrandr
+0
+-47
+
+
+GTK;Settings;HardwareSettings;X-LXDE-Settings
+pantalla,monitor,tv,extender,proyector,xrandr,tasa de actualización,posición,activar,desactivar
+-lxsession-default-apps.desktop
+Aplicaciones predeterminadas para LXSession
+Cambie las aplicaciones predeterminadas en LXDE
+preferences-desktop
+
+8
+
+lxsession-default-apps
+0
+1
+
+
+GTK;Settings;DesktopSettings;X-LXDE-Settings
+
+-shares.desktop
+Carpetas compartidas
+Configure qué carpetas están disponibles para su red local
+folder-remote
+
+8
+
+shares-admin
+6
+0
+
+
+GNOME;GTK;System;Settings;X-GNOME-NetworkSettings
+
+-system-config-printer.desktop
+Configuración de impresión
+Configurar impresoras
+printer
+
+8
+Configuración de impresión
+system-config-printer
+2
+0
+
+
+GNOME;GTK;Settings;HardwareSettings;X-GNOME-Settings-Panel;X-Unity-Settings-Panel;System;Printing
+Printer,Queue,Print,Paper,Ink,Toner
+-lxsession-edit.desktop
+Configuración de la sesión de escritorio
+Gestione las aplicaciones cargadas en la sesión de escritorio
+preferences-desktop
+
+8
+
+lxsession-edit
+0
+1
+
+
+GTK;Settings;DesktopSettings;X-LXDE-Settings
+
+-org.xfce.mousepad-settings.desktop
+Configuración del editor de texto
+Configure el editor de texto Mousepad
+org.xfce.mousepad
+
+8
+
+mousepad --preferences
+2
+-3
+
+
+XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings
+
+-connman-gtk.desktop
+Connman Settings
+
+preferences-system-network
+
+8
+
+connman-gtk
+0
+0
+
+
+GTK;GNOME;Settings;X-GNOME-Settings-Panel;X-Unity-Settings-Panel;HardwareSettings
+connman,network,settings,wired,wifi,wi-fi,bluetooth,vpn,tethering
+-redhat-userpasswd.desktop
+Contraseña
+Cambio de su contraseña de ingreso
+password
+
+8
+
+userpasswd
+0
+0
+
+
+X-Red-Hat-Base;X-GNOME-PersonalSettings;Settings
+
+-redhat-userinfo.desktop
+Datos personales
+Cambio de la informacion personal
+user_icon
+
+8
+
+userinfo
+0
+0
+
+
+Settings;X-GNOME-PersonalSettings
+
+-obconf.desktop
+Gestor de configuración de Openbox
+Configura i personaliza el gestor de ventanas Openbox
+obconf
+
+8
+Configuration Manager
+obconf %f
+2
+0
+
+
+Settings;DesktopSettings;GTK
+openbox,settings,configurations,themes
+-synaptic.desktop
+Gestor de paquetes Synaptic
+Instalar, desinstalar y actualizar los paquetes de software
+synaptic
+
+8
+Gestor de paquetes
+synaptic-pkexec
+2
+0
+
+
+PackageManager;GTK;System;Settings
+
+-time.desktop
+Hora y fecha
+Cambiar hora, fecha y zona horaria
+time-admin
+
+8
+
+time-admin
+2
+0
+
+
+GNOME;GTK;System;Settings
+
+-lxappearance.desktop
+Personalizar apariencia y comportamiento
+Personaliza la apariencia y el comportamiento del escritorio y las aplicaciones
+preferences-desktop-theme
+
+8
+Personalizar apariencia y comportamiento
+lxappearance
+2
+-47
+
+
+GTK;Settings;DesktopSettings;X-LXDE-Settings
+ventanas,preferencias,configuraciones,tema,estilo,apariencia
+-pcmanfm-desktop-pref.desktop
+Preferencias del escritorio
+Cambiar el fondo y el comportamiento del escritorio
+user-desktop
+
+8
+
+pcmanfm --desktop-pref
+2
+-47
+
+
+Settings;GTK;DesktopSettings;X-LXDE-Settings
+
+-lxhotkey-gtk.desktop
+Setup Hot Keys
+View and change Window Manager global shortcuts
+preferences-desktop-keyboard
+
+8
+
+lxhotkey --gui=gtk
+2
+-47
+
+
+DesktopSettings;Settings;Core;GTK
+hotkey,shortcut,system,settings
+-lxinput.desktop
+Teclado y ratón
+Configurar el teclado, ratón y otros dispositivos de entrada
+input-keyboard
+
+8
+
+lxinput
+2
+-47
+
+
+GTK;Settings;HardwareSettings;X-LXDE-Settings
+
+-users.desktop
+Usuarios y grupos
+Añadir o quitar usuarios y grupos
+config-users
+
+8
+
+users-admin
+2
+0
+
+
+GNOME;GTK;System;Settings
+
+-xscreensaver-settings.desktop
+XScreenSaver Settings
+Change screensaver properties
+xscreensaver
+
+8
+
+xscreensaver-settings
+0
+0
+
+
+Settings;DesktopSettings;Security
+
+
+
