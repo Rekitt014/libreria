@@ -1,0 +1,31 @@
+name: CI/CD - Libreria
+on:
+  push:
+    branches:
+      - master
+jobs:
+  build-push-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del código
+        uses: actions/checkout@v4
+      - name: Iniciar sesión en Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+      - name: Construir y subir la imagen
+        uses: docker/build-push-action@v5
+        with:
+          push: true
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/libreria:latest
+      - name: Desplegar en la máquina Debian
+        run: |
+          echo "${{ secrets.SSH_KEY_B64 }}" | base64 -d > key.pem
+          chmod 600 key.pem
+          ssh -i key.pem -o StrictHostKeyChecking=no ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }} "
+            docker pull ${{ secrets.DOCKERHUB_USERNAME }}/libreria:latest &&
+            docker stop libreria || true &&
+            docker rm libreria || true &&
+            docker run -d --name libreria -p 80:80 ${{ secrets.DOCKERHUB_USERNAME }}/libreria:latest
+          "
